@@ -418,7 +418,10 @@ export const FORMATIONS: Formation[] = [
     //  · E-learning tutoré — le pack des 3 modules Cisco Networking Academy (210 h), offre standard
     //  · Présentiel — parcours complet condensé sur 5 jours (35 h), session programmée
     modalites: ['E-learning', 'Présentiel'],
-    description: 'Les trois modules du cursus CCNA réunis en un seul parcours — ITN, SRWE et ENSA — avec l\'accès à Packet Tracer : 210 heures en e-learning tutoré, voucher d\'examen 200-301 compris. Également proposé en présentiel, parcours complet condensé sur 5 jours (35 h), lors des sessions programmées.',
+    // 25/11/2026 : la description annonçait « voucher d'examen 200-301 compris »,
+    // en contradiction avec la décision du 31/10/2026 et avec le bloc tarifs
+    // affiché sur la fiche. Corrigé — cette description alimente le JSON-LD.
+    description: 'Les trois modules du cursus CCNA réunis en un seul parcours — ITN, SRWE et ENSA — avec l\'accès à Packet Tracer : 210 heures en e-learning tutoré. Également proposé en présentiel, parcours complet condensé sur 5 jours (35 h), lors des sessions programmées. Examen en option : le voucher Pearson VUE 200-301 n\'est pas compris dans le tarif, il est ajouté au devis sur demande.',
     prix: { presentiel: 1950, foad: null, elearning: 1290 },
     prixPublic: true,
     prixPublicElearning: true,

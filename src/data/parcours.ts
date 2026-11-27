@@ -170,12 +170,16 @@ export const PARCOURS: Parcours[] = [
         ],
         alternative: {
           slug: 'ccna-cisco',
-          texte: "Ces trois modules existent aussi d'un seul tenant : CCNA v2.0 — Parcours complet, 210 h en e-learning tutoré ou 35 h en présentiel, voucher d'examen 200-301 compris.",
+          // 25/11/2026 : « voucher d'examen 200-301 compris » retiré — le voucher
+          // n'est compris dans aucun tarif depuis le 31/10/2026.
+          texte: "Ces trois modules existent aussi d'un seul tenant : CCNA v2.0 — Parcours complet, 210 h en e-learning tutoré ou 35 h en présentiel. Examen en option.",
         },
       },
       {
         rang: 3,
-        modalite: "À distance à votre rythme, ou en immersion — ce bloc se suit aussi en présentiel, voucher d'examen compris",
+        // 25/11/2026 : « voucher d'examen compris » remplacé par « examen en option »
+        // (décision du 31/10/2026).
+        modalite: "À distance à votre rythme, ou en immersion — ce bloc se suit aussi en présentiel ; examen de certification en option",
         titre: 'Bloc 3 — Niveau professionnel',
         intention: 'Passer d\'exécutant à concepteur d\'infrastructure. RS en cours d\'enregistrement.',
         etapes: [

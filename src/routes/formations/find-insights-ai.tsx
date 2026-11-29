@@ -94,7 +94,9 @@ const DATA = {
     organisme:  'Cisco Networking Academy',
     format:     '1 module, 48 vidéos, 12 exercices d\'analyse thématique, 3 heures de vidéo, examen final',
     score:      'Selon barème Cisco Networking Academy',
-    note: 'Cours disponible en français. Cours suivant recommandé : Construire son CV avec l\'IA, ou Cisco AI Technical Practitioner pour la voie technique certifiante.',
+    // 29/11/2026 : la note renvoyait au Cisco AI Technical Practitioner, sorti de
+    // l'offre le 13/11/2026. Remplacé par deux cours réellement au catalogue.
+    note: 'Cours disponible en français. Cours suivant recommandé : Construire son CV avec l\'IA, ou Data Analytics Essentials pour la voie technique.',
   },
 
   // Méthodes pédagogiques

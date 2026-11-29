@@ -313,7 +313,10 @@ export function Header() {
       {/* Ticker */}
       <div className="nav-ticker">
         <div className="nav-ticker-inner">
-          <a className="nav-ticker-flash" href="/formations">Nouveau · Intelligence artificielle — cinq formations Cisco et deux parcours, de la découverte en français à la certification Cisco AI Technical Practitioner</a>
+          {/* 29/11/2026 : le bandeau annonçait « jusqu'à la certification Cisco AI
+              Technical Practitioner ». L'AITECH est sorti de l'offre le 13/11/2026 :
+              l'annoncer ici induisait le public en erreur (indicateur 1). */}
+          <a className="nav-ticker-flash" href="/formations">Nouveau · Intelligence artificielle — cinq formations Cisco Networking Academy, de la découverte en français à l'analyse de données assistée par IA, badge et certificat à la clé</a>
           <span>Référentiel National Qualité V2 — décret n° 2026-728 du 1er août 2026, applicable au 1er novembre 2026 : nos fiches formation publient taux, blocs, passerelles et débouchés</span>
           <span>Certifications professionnelles : deux dossiers déposés au Répertoire spécifique de France Compétences, n° 53224 et n° 53693, en cours d'instruction</span>
         </div>

@@ -62,9 +62,22 @@ function parseDateRange(label: string): { start: Date; end: Date } | null {
   return null
 }
 
+// 29/11/2026 : une session dont la date de fin est passée sortait encore dans les
+// compteurs et dans le Gantt. Le calendrier annonçait ainsi une session « programmée »
+// qui s'était terminée des semaines plus tôt. L'indicateur 1 interdit d'appeler à
+// s'inscrire à une session qui ne peut plus accueillir personne : elle est écartée ici,
+// une fois pour toutes, plutôt que corrigée à la main à chaque fin de session.
+const DEBUT_DU_JOUR = (() => { const d = new Date(); d.setHours(0, 0, 0, 0); return d })()
+
+const estTerminee = (fin: string): boolean => {
+  const d = new Date(fin)
+  return !Number.isNaN(d.getTime()) && d < DEBUT_DU_JOUR
+}
+
 const SESSIONS: Session[] = SESSIONS_PLANIFIEES.flatMap(p => {
   const f = FORMATIONS.find(x => x.slug === p.slug)
   if (!f || !f.modalites.includes(p.modalite)) return []
+  if (estTerminee(p.fin)) return []
   return [{
     id: `${p.slug}__${p.territoire}__${p.modalite}`.replace(/\s/g, '-'),
     formation: f,
@@ -351,8 +364,9 @@ function CalendrierPage() {
             <span style={{ fontFamily: 'var(--font-title)', fontSize: '0.70rem', fontWeight: 600, letterSpacing: '0.20em', textTransform: 'uppercase', color: 'var(--g-red)', display: 'block', marginBottom: '0.6rem' }}>Formations · Sessions</span>
             <h1 style={{ fontFamily: 'var(--font-title)', fontSize: 'clamp(1.8rem,3vw,2.8rem)', fontWeight: 700, color: '#fff', textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: '0.75rem' }}>Calendrier des sessions</h1>
             <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,0.62)', maxWidth: '680px', lineHeight: 1.8, marginBottom: '1.75rem' }}>
+              {/* 29/11/2026 : l'accord était figé au pluriel — « 1 sessions programmées ». */}
               {SESSIONS.length > 0
-                ? `${SESSIONS.length} sessions programmées. Dates confirmées sur convocation.`
+                ? `${SESSIONS.length} session${SESSIONS.length > 1 ? 's' : ''} programmée${SESSIONS.length > 1 ? 's' : ''}. Dates confirmées sur convocation.`
                 : "Prochaines sessions en cours de planification — contactez-nous pour convenir d'une date."}
             </p>
             {/* Ce calendrier ne concerne que les formations qui ont une date de
@@ -368,6 +382,16 @@ function CalendrierPage() {
               le parcours démarre 72 h après la validation administrative de votre inscription,
               quelle que soit la date.
             </p>
+            {/* 29/11/2026 : le paragraphe ci-dessus annonce un calendrier du présentiel.
+                Quand aucune session présentielle n'est programmée, le dire franchement
+                plutôt que laisser le visiteur chercher une date qui n'existe pas. */}
+            {SESSIONS.filter(x => x.modalite === 'Présentiel').length === 0 && (
+              <p style={{ fontSize: '0.92rem', color: 'rgba(255,255,255,0.55)', maxWidth: '680px', lineHeight: 1.8, marginBottom: '1.75rem', borderLeft: '2px solid var(--g-red)', paddingLeft: '1rem' }}>
+                <strong style={{ color: 'rgba(255,255,255,0.80)' }}>Aucune session en présentiel n'est programmée à ce jour.</strong>{' '}
+                Le présentiel reste ouvert en intra, dans vos locaux et à la date qui vous
+                convient : demandez un devis, nous construisons la session avec vous.
+              </p>
+            )}
             <div style={{ display: 'flex', gap: '2.5rem', flexWrap: 'wrap' }}>
               {[ {val:FORMATIONS.length.toString(),label:'Formations'}, {val:SESSIONS.filter(x=>x.modalite==='Présentiel').length.toString(),label:'Présentiel'}, {val:SESSIONS.filter(x=>x.modalite==='FOAD').length.toString(),label:'FOAD'}, {val:(SESSIONS.filter(x=>x.statut==='en_preparation').length + SESSIONS_PREP.length) > 0 ? (SESSIONS.filter(x=>x.statut==='en_preparation').length + SESSIONS_PREP.length).toString() : '—',label:'Planifiées'} ].map(st => (
                 <div key={st.label}><div style={{ fontFamily: 'var(--font-title)', fontSize: '1.9rem', fontWeight: 700, color: 'var(--g-red)', lineHeight: 1 }}>{st.val}</div><div style={{ fontFamily: 'var(--font-title)', fontSize: '0.60rem', fontWeight: 600, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.35)', marginTop: '0.2rem' }}>{st.label}</div></div>

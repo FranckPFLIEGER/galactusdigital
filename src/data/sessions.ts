@@ -44,7 +44,9 @@ export const SESSIONS_PLANIFIEES: SessionPlanifiee[] = [
   { slug: 'jncia-junos', territoire: 'Tous territoires', modalite: 'FOAD', debut: '2026-10-20', fin: '2026-10-30', complet: true, inscrits: 1 },
 
   // Présentiel Martinique — planning 2027
-{ slug: 'ccna-cisco', territoire: 'Martinique', modalite: 'Présentiel', debut: '2027-03-15', fin: '2027-03-19' },
+  // 29/11/2026 : session CCNA parcours complet du 15 au 19 mars 2027 annulée.
+  // Retirée du calendrier plutôt que laissée affichée : l'indicateur 1 interdit
+  // d'appeler à s'inscrire à une session qui n'aura pas lieu.
 ]
 
 // ── Libellés ─────────────────────────────────────────────────────────────────

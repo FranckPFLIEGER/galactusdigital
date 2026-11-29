@@ -65,6 +65,7 @@ import { Route as FormationsCcnaEnsaRouteImport } from './routes/formations/ccna
 import { Route as FormationsCcnaCiscoRouteImport } from './routes/formations/ccna-cisco'
 import { Route as FormationsBuildResumeAiRouteImport } from './routes/formations/build-resume-ai'
 import { Route as FormationsBasesMaterielInformatiqueRouteImport } from './routes/formations/bases-materiel-informatique'
+import { Route as FormationsAiTechnicalPractitionerRouteImport } from './routes/formations/ai-technical-practitioner'
 import { Route as CertificationsRsInfrastructureReseauRouteImport } from './routes/certifications-rs/infrastructure-reseau'
 import { Route as CertificationsRsIncidentsSecuriteRouteImport } from './routes/certifications-rs/incidents-securite'
 
@@ -371,6 +372,12 @@ const FormationsBasesMaterielInformatiqueRoute =
     path: '/formations/bases-materiel-informatique',
     getParentRoute: () => rootRouteImport,
   } as any)
+const FormationsAiTechnicalPractitionerRoute =
+  FormationsAiTechnicalPractitionerRouteImport.update({
+    id: '/formations/ai-technical-practitioner',
+    path: '/formations/ai-technical-practitioner',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const CertificationsRsInfrastructureReseauRoute =
   CertificationsRsInfrastructureReseauRouteImport.update({
     id: '/certifications-rs/infrastructure-reseau',
@@ -405,6 +412,7 @@ export interface FileRoutesByFullPath {
   '/temoignages': typeof TemoignagesRoute
   '/certifications-rs/incidents-securite': typeof CertificationsRsIncidentsSecuriteRoute
   '/certifications-rs/infrastructure-reseau': typeof CertificationsRsInfrastructureReseauRoute
+  '/formations/ai-technical-practitioner': typeof FormationsAiTechnicalPractitionerRoute
   '/formations/bases-materiel-informatique': typeof FormationsBasesMaterielInformatiqueRoute
   '/formations/build-resume-ai': typeof FormationsBuildResumeAiRoute
   '/formations/ccna-cisco': typeof FormationsCcnaCiscoRoute
@@ -465,6 +473,7 @@ export interface FileRoutesByTo {
   '/temoignages': typeof TemoignagesRoute
   '/certifications-rs/incidents-securite': typeof CertificationsRsIncidentsSecuriteRoute
   '/certifications-rs/infrastructure-reseau': typeof CertificationsRsInfrastructureReseauRoute
+  '/formations/ai-technical-practitioner': typeof FormationsAiTechnicalPractitionerRoute
   '/formations/bases-materiel-informatique': typeof FormationsBasesMaterielInformatiqueRoute
   '/formations/build-resume-ai': typeof FormationsBuildResumeAiRoute
   '/formations/ccna-cisco': typeof FormationsCcnaCiscoRoute
@@ -526,6 +535,7 @@ export interface FileRoutesById {
   '/temoignages': typeof TemoignagesRoute
   '/certifications-rs/incidents-securite': typeof CertificationsRsIncidentsSecuriteRoute
   '/certifications-rs/infrastructure-reseau': typeof CertificationsRsInfrastructureReseauRoute
+  '/formations/ai-technical-practitioner': typeof FormationsAiTechnicalPractitionerRoute
   '/formations/bases-materiel-informatique': typeof FormationsBasesMaterielInformatiqueRoute
   '/formations/build-resume-ai': typeof FormationsBuildResumeAiRoute
   '/formations/ccna-cisco': typeof FormationsCcnaCiscoRoute
@@ -588,6 +598,7 @@ export interface FileRouteTypes {
     | '/temoignages'
     | '/certifications-rs/incidents-securite'
     | '/certifications-rs/infrastructure-reseau'
+    | '/formations/ai-technical-practitioner'
     | '/formations/bases-materiel-informatique'
     | '/formations/build-resume-ai'
     | '/formations/ccna-cisco'
@@ -648,6 +659,7 @@ export interface FileRouteTypes {
     | '/temoignages'
     | '/certifications-rs/incidents-securite'
     | '/certifications-rs/infrastructure-reseau'
+    | '/formations/ai-technical-practitioner'
     | '/formations/bases-materiel-informatique'
     | '/formations/build-resume-ai'
     | '/formations/ccna-cisco'
@@ -708,6 +720,7 @@ export interface FileRouteTypes {
     | '/temoignages'
     | '/certifications-rs/incidents-securite'
     | '/certifications-rs/infrastructure-reseau'
+    | '/formations/ai-technical-practitioner'
     | '/formations/bases-materiel-informatique'
     | '/formations/build-resume-ai'
     | '/formations/ccna-cisco'
@@ -769,6 +782,7 @@ export interface RootRouteChildren {
   TemoignagesRoute: typeof TemoignagesRoute
   CertificationsRsIncidentsSecuriteRoute: typeof CertificationsRsIncidentsSecuriteRoute
   CertificationsRsInfrastructureReseauRoute: typeof CertificationsRsInfrastructureReseauRoute
+  FormationsAiTechnicalPractitionerRoute: typeof FormationsAiTechnicalPractitionerRoute
   FormationsBasesMaterielInformatiqueRoute: typeof FormationsBasesMaterielInformatiqueRoute
   FormationsBuildResumeAiRoute: typeof FormationsBuildResumeAiRoute
   FormationsCcnaCiscoRoute: typeof FormationsCcnaCiscoRoute
@@ -1203,6 +1217,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FormationsBasesMaterielInformatiqueRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/formations/ai-technical-practitioner': {
+      id: '/formations/ai-technical-practitioner'
+      path: '/formations/ai-technical-practitioner'
+      fullPath: '/formations/ai-technical-practitioner'
+      preLoaderRoute: typeof FormationsAiTechnicalPractitionerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/certifications-rs/infrastructure-reseau': {
       id: '/certifications-rs/infrastructure-reseau'
       path: '/certifications-rs/infrastructure-reseau'
@@ -1243,6 +1264,8 @@ const rootRouteChildren: RootRouteChildren = {
     CertificationsRsIncidentsSecuriteRoute,
   CertificationsRsInfrastructureReseauRoute:
     CertificationsRsInfrastructureReseauRoute,
+  FormationsAiTechnicalPractitionerRoute:
+    FormationsAiTechnicalPractitionerRoute,
   FormationsBasesMaterielInformatiqueRoute:
     FormationsBasesMaterielInformatiqueRoute,
   FormationsBuildResumeAiRoute: FormationsBuildResumeAiRoute,

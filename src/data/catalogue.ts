@@ -691,13 +691,36 @@ export const FORMATIONS: Formation[] = [
 
   // ── INTELLIGENCE ARTIFICIELLE — catalogue Cisco AI relevé le 12/11/2026
   //
-  // RETRAIT DU 13/11/2026 — Cisco AI Technical Practitioner (AITECH) est sorti
-  // du catalogue. L'organisme dispose du cours sur la plateforme, mais pas de
-  // la certification 810-110 : présenter une préparation à un examen que le
-  // formateur n'a pas passé lui-même n'est pas tenable au regard de
-  // l'indicateur 21 du RNQ. Le jour où l'examen est passé, l'entrée se
-  // réintroduit avec sa fiche et le parcours qui allait avec.
-  // dans la console instructeur NetAcad. Les cours IBM SkillsBuild (AI
+  // RETRAIT DU 13/11/2026, LEVÉ LE 29/11/2026 — Cisco AI Technical Practitioner
+  // (AITECH) était sorti du catalogue : l'organisme disposait du cours mais pas
+  // de la certification 810-110, et présenter une préparation à un examen que le
+  // formateur n'a pas passé lui-même n'était pas tenable au regard de
+  // l'indicateur 21 du RNQ.
+  //
+  // Le 29/11/2026, relevé fait dans le catalogue NetAcad de l'académie : la série
+  // AITECH y est bien publiée par Cisco Networking Academy, en trois cours de 6 h,
+  // 5 h et 5 h, chacun portant sa propre section « Achievements — Badges you can
+  // earn in this course ». L'entrée revient donc, mais sur ce seul périmètre :
+  // les trois cours et leurs badges, qui sont ce que l'organisme délivre
+  // réellement. Aucune mention de l'examen 810-110, aucun voucher même en option,
+  // aucune promesse de certification éditeur — `examCode` reste vide et `voucher`
+  // à 0. La raison du retrait ne tombe que tant que cette ligne est tenue.
+  {
+    slug: 'ai-technical-practitioner',
+    titre: 'AI Technical Practitioner',
+    titreLong: 'Cisco AI Technical Practitioner (AITECH) — les trois cours de la série',
+    editeur: 'Cisco Networking Academy', famille: 'Intelligence artificielle',
+    niveau: 'Intermédiaire', duree: '16 heures', dureeJours: 2,
+    certification: 'Trois badges de cours Cisco Networking Academy — AI Technical Practitioner Foundations, Optimizing Generative AI for Technical Work, Advanced Generative AI Skills',
+    examCode: '',
+    modalites: ['E-learning'],
+    description: "La série AITECH de Cisco Networking Academy, en trois cours : écosystème de l'IA générative, boîte à outils de l'architecte, ingénierie de prompt pour la précision technique, sécurité et confidentialité ; puis évaluation et débogage des réponses, prompts chaînés, recherche et synthèse assistées ; enfin ingénierie logicielle assistée par IA, exploration de données, personnalisation de modèles, RAG et déploiement local, workflows et IA agentique. Un badge Cisco Networking Academy par cours.",
+    prix: { presentiel: null, foad: null, elearning: 630 },
+    prixPublicElearning: true,
+    langue: 'en',
+    voucher: 0,
+  },
+  // Relevé dans la console instructeur NetAcad. Les cours IBM SkillsBuild (AI
   // Fundamentals) ne figurent pas dans l'offre de l'académie : ils ne sont
   // pas proposés. La langue de chaque cours est indiquée sur sa fiche.
   {

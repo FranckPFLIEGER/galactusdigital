@@ -151,7 +151,7 @@ function DemarchePedagogiquePage() {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(220px,1fr))', gap: '1.5rem' }}>
               {[
                 { phase: 'Avant la formation', items: ['Évaluation des besoins (entretien + questionnaire)', 'Évaluation des prérequis (entretien + questionnaire)', 'Analyse du profil et des attentes', "Vérification de l'équipement pour la FOAD"] },
-                { phase: 'Pendant la formation', items: ['Évaluation des attentes (entretien + questionnaire)', "Évaluation des acquis (mise en situation + simulateur + QCM)", 'Évaluation de satisfaction "à chaud"', 'Tour de table quotidien', 'Passage de la certification éditeur', "Attestation de fin de formation"] },
+                { phase: 'Pendant la formation', items: ['Évaluation des attentes (entretien + questionnaire)', "Évaluation des acquis (mise en situation + simulateur + QCM)", 'Évaluation de satisfaction "à chaud"', 'Tour de table quotidien', 'Passage de l\'examen final Cisco Networking Academy', "Attestation de fin de formation"] },
                 { phase: 'Après la formation', items: ['Évaluation pédagogique (bilan)', 'Évaluation du transfert sur le poste de travail', "Sollicitation \"à froid\" 2 mois après la formation", "Relance hiérarchie pour mesurer l'impact", "Suivi de l'insertion professionnelle si applicable"] },
               ].map(p => (
                 <div key={p.phase} style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,255,255,0.06)', borderTop: '3px solid var(--g-red)', padding: '2rem' }}>

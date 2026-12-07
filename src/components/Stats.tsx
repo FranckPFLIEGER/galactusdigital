@@ -1,5 +1,5 @@
 import { useIntersection } from '../hooks/useIntersection'
-import { RESULTATS_ANNUELS, RESULTATS_TOTAL_FORMES } from '../data/resultats'
+import { RESULTATS_ANNUELS, RESULTATS_TOTAL_FORMES, RESULTATS_PERIODE } from '../data/resultats'
 
 /** Dernier exercice clos — l'année en cours est exclue de la vitrine (voir plus bas). */
 const ANNEE_EN_COURS = String(new Date().getFullYear())
@@ -18,7 +18,10 @@ const stats = [
   // de l'activité. L'exercice 2026 est publié en entier dans le tableau par année de la
   // page Démarche qualité — rien n'est masqué, seule la vitrine prend l'année close.
   { num: String(derniereClose.formes), label: `stagiaires en ${derniereClose.annee}` },
-  { num: String(RESULTATS_TOTAL_FORMES), label: 'candidats formés, toutes formations, en 4 ans' },
+  // 02/12/2026 : « en 4 ans » annonçait une période plus longue que les chiffres qui la
+  // composent — 115 + 272 + 131 = 518 sur trois exercices clos. La période vient
+  // désormais de resultats.ts, elle ne peut plus diverger de son propre détail.
+  { num: String(RESULTATS_TOTAL_FORMES), label: `candidats formés, toutes formations (${RESULTATS_PERIODE})` },
   { num: '0', label: 'abandon en cours de parcours (2023-2025)' },
 ]
 

@@ -12,7 +12,7 @@ export const Route = createFileRoute('/formations/ai-technical-practitioner')({
     meta: [
       { property: 'og:url', content: 'https://galactusdigital.com/formations/ai-technical-practitioner' },
       { title: "Cisco AI Technical Practitioner (AITECH) — Formation | GALACTUS Digital" },
-      { name: "description", content: "Série AITECH de Cisco Networking Academy : trois cours, 16 heures en e-learning tutoré, un badge par cours. Cours dispensés en anglais. Organisme certifié Qualiopi." },
+      { name: "description", content: "Série AITECH de Cisco Networking Academy : trois cours, 40 heures en e-learning tutoré, un badge par cours. Cours dispensés en anglais. Organisme certifié Qualiopi." },
     ],
     links: [{ rel: 'canonical', href: 'https://galactusdigital.com/formations/ai-technical-practitioner' }],
   }),
@@ -36,11 +36,11 @@ const DATA = {
   niveau: 'Intermédiaire',
   partenaire: 'Partenaire Cisco n° 3018982',
   certification: 'Trois badges de cours Cisco Networking Academy',
-  duree: '16 heures',
+  duree: '40 heures',
   groupeMin: 4,
   groupeMax: 12,
   lieux: ['Martinique', 'Guadeloupe', 'Paris'],
-  description: `La série AITECH de Cisco Networking Academy, suivie de bout en bout : trois cours de 6 h, 5 h et 5 h, consacrés à l'usage professionnel de l'IA générative dans un contexte technique. Le premier pose l'écosystème, la boîte à outils, l'ingénierie de prompt et les risques de sécurité et de confidentialité. Le deuxième apprend à évaluer, déboguer et fiabiliser ce que produit un modèle, puis à enchaîner des prompts pour des tâches complexes. Le troisième ouvre sur l'ingénierie logicielle assistée, l'exploration de données, la personnalisation de modèles, le RAG, le déploiement local et les workflows agentiques. Chaque cours délivre son propre badge Cisco Networking Academy.`,
+  description: `La série AITECH de Cisco Networking Academy, suivie de bout en bout, en 40 heures d'e-learning tutoré : les trois cours de la série — 16 heures de contenu Cisco Networking Academy — complétés par le tutorat, les travaux pratiques et les évaluations, consacrés à l'usage professionnel de l'IA générative dans un contexte technique. Le premier pose l'écosystème, la boîte à outils, l'ingénierie de prompt et les risques de sécurité et de confidentialité. Le deuxième apprend à évaluer, déboguer et fiabiliser ce que produit un modèle, puis à enchaîner des prompts pour des tâches complexes. Le troisième ouvre sur l'ingénierie logicielle assistée, l'exploration de données, la personnalisation de modèles, le RAG, le déploiement local et les workflows agentiques. Chaque cours délivre son propre badge Cisco Networking Academy.`,
   objectifs: [
     "Décrire les grandes familles de modèles génératifs — texte, image, audio, code, multimodal — et leurs usages techniques",
     "Construire une boîte à outils IA : services en ligne, modèles locaux, contrôle des accès, capacités d'entreprise",
@@ -227,7 +227,7 @@ function FormationPage() {
                       <div style={{ fontFamily: "var(--font-title)", fontSize: "0.60rem", fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: "rgba(255,255,255,0.65)", marginBottom: "0.2rem" }}>Cours 1 · AITECH Foundations</div>
                       <div style={{ fontFamily: "var(--font-title)", fontSize: "0.88rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.06em", color: "#fff" }}>Fondations de l&rsquo;IA technique</div>
                     </div>
-                    <div style={{ display: "flex", alignItems: "center", gap: "0.3rem", fontSize: "0.78rem", color: "rgba(255,255,255,0.75)" }}><Clock size={13} />6 h</div>
+                    <div style={{ display: "flex", alignItems: "center", gap: "0.3rem", fontSize: "0.78rem", color: "rgba(255,255,255,0.75)" }}><Clock size={13} />6 h de contenu</div>
                   </div>
                   <div style={{ padding: "1rem 1.25rem", background: "var(--g-white)" }}>
                     <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "0.45rem" }}>
@@ -244,7 +244,7 @@ function FormationPage() {
                       <div style={{ fontFamily: "var(--font-title)", fontSize: "0.60rem", fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: "rgba(255,255,255,0.65)", marginBottom: "0.2rem" }}>Cours 2 · Optimizing Generative AI</div>
                       <div style={{ fontFamily: "var(--font-title)", fontSize: "0.88rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.06em", color: "#fff" }}>Fiabiliser ce que produit l&rsquo;IA</div>
                     </div>
-                    <div style={{ display: "flex", alignItems: "center", gap: "0.3rem", fontSize: "0.78rem", color: "rgba(255,255,255,0.75)" }}><Clock size={13} />5 h</div>
+                    <div style={{ display: "flex", alignItems: "center", gap: "0.3rem", fontSize: "0.78rem", color: "rgba(255,255,255,0.75)" }}><Clock size={13} />5 h de contenu</div>
                   </div>
                   <div style={{ padding: "1rem 1.25rem", background: "var(--g-white)" }}>
                     <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "0.45rem" }}>
@@ -261,7 +261,7 @@ function FormationPage() {
                       <div style={{ fontFamily: "var(--font-title)", fontSize: "0.60rem", fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: "rgba(255,255,255,0.65)", marginBottom: "0.2rem" }}>Cours 3 · Advanced Generative AI Skills</div>
                       <div style={{ fontFamily: "var(--font-title)", fontSize: "0.88rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.06em", color: "#fff" }}>IA, code, données et workflows</div>
                     </div>
-                    <div style={{ display: "flex", alignItems: "center", gap: "0.3rem", fontSize: "0.78rem", color: "rgba(255,255,255,0.75)" }}><Clock size={13} />5 h</div>
+                    <div style={{ display: "flex", alignItems: "center", gap: "0.3rem", fontSize: "0.78rem", color: "rgba(255,255,255,0.75)" }}><Clock size={13} />5 h de contenu</div>
                   </div>
                   <div style={{ padding: "1rem 1.25rem", background: "var(--g-white)" }}>
                     <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "0.45rem" }}>

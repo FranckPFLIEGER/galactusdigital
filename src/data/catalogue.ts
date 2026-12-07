@@ -710,7 +710,11 @@ export const FORMATIONS: Formation[] = [
     titre: 'AI Technical Practitioner',
     titreLong: 'Cisco AI Technical Practitioner (AITECH) — les trois cours de la série',
     editeur: 'Cisco Networking Academy', famille: 'Intelligence artificielle',
-    niveau: 'Intermédiaire', duree: '16 heures', dureeJours: 2,
+    niveau: 'Intermédiaire', duree: '40 heures', dureeJours: 5,
+    // 02/12/2026 : la fiche annonçait 16 heures, qui est le volume de CONTENU des
+    // trois cours NetAcad (6 + 5 + 5). Le volume de FORMATION vendu est de 40 heures :
+    // contenu, tutorat, travaux pratiques et évaluations. 630 € / 40 h = 15,75 €/h,
+    // cohérent avec le reste du catalogue, contre 39 €/h avec l'ancienne durée.
     certification: 'Trois badges de cours Cisco Networking Academy — AI Technical Practitioner Foundations, Optimizing Generative AI for Technical Work, Advanced Generative AI Skills',
     examCode: '',
     modalites: ['E-learning'],

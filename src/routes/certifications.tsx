@@ -196,7 +196,7 @@ function CertificationsPage() {
                     Certification GALACTUS Digital
                   </div>
                   {/* « Certificateur » seul affirmait un statut que l'organisme
-                      n'a pas encore : les deux dossiers sont en instruction au
+                      n'a pas encore : le dossier n° 53224 est en instruction au
                       Répertoire spécifique. Le bandeau noir plus bas le dit,
                       mais l'étiquette, elle, l'affirmait sans réserve — et c'est
                       elle qu'on lit en premier (indicateur 1 du RNQ V2).
@@ -231,7 +231,7 @@ function CertificationsPage() {
                 <div style={{ padding: "1.5rem 2rem" }}>
                   <div style={{ display: "flex", flexDirection: "column", gap: "0.85rem" }}>
                     {/* Tout ce qui suit décrit un dispositif qui n'existera qu'à
-                        l'enregistrement des deux certifications au Répertoire
+                        l'enregistrement de la certification au Répertoire
                         spécifique. Le bandeau du site dit « en cours d'instruction »
                         sur chaque page, mais un lecteur qui arrive directement ici
                         voyait un examen en service. Cette phrase fait le lien. */}

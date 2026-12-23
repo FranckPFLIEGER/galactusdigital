@@ -318,7 +318,7 @@ export function Header() {
               l'annoncer ici induisait le public en erreur (indicateur 1). */}
           <a className="nav-ticker-flash" href="/formations">Nouveau · Intelligence artificielle — six formations Cisco Networking Academy, de la découverte en français à l'analyse de données assistée par IA, badge et certificat à la clé</a>
           <span>Référentiel National Qualité V2 — décret n° 2026-728 du 1er août 2026, applicable au 1er novembre 2026 : nos fiches formation publient taux, blocs, passerelles et débouchés</span>
-          <span>Certifications professionnelles : deux dossiers déposés au Répertoire spécifique de France Compétences, n° 53224 et n° 53693, en cours d'instruction</span>
+          <span>Certification professionnelle : dossier n° 53224 déposé au Répertoire spécifique de France Compétences, en cours d'instruction</span>
         </div>
       </div>
 

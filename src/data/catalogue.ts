@@ -51,8 +51,9 @@
 // la durée fait le reste : 19,33 €/h pour l'associate certifiant, soit le
 // tarif de CCNA Cybersecurity. Tout tarif du catalogue doit pouvoir
 // s'expliquer en une phrase devant un financeur. Ils sont par
-// ailleurs alignés sur les deux offres CPF adossées aux certifications RS
-// n° 53224 et n° 53693, à déclarer après décision de France Compétences.
+// ailleurs alignés sur l'offre CPF adossée à la certification RS
+// n° 53224, à déclarer après décision de France Compétences. Le dossier
+// n° 53693 a été refusé le 15/12/2026 (notifié le 16/12) : ne rien en déclarer.
 //
 // Cette politique est reprise telle quelle sur /certifications, /elearning et
 // /demarche-pedagogique. Toute modification ici doit être répercutée sur ces

@@ -8,7 +8,7 @@ export const Route = createFileRoute('/certifications-rs/')({
   head: () => ({
     meta: [
       { title: 'Certifications professionnelles RS — GALACTUS Digital' },
-      { name: 'description', content: "Les deux dossiers de certification professionnelle déposés par GALACTUS Digital au Répertoire spécifique de France Compétences — infrastructure réseau (n° 53224) et incidents de sécurité (n° 53693) — en cours d'instruction. Aucune des deux n'est enregistrée à ce jour." },
+      { name: 'description', content: "Le dossier de certification professionnelle déposé par GALACTUS Digital au Répertoire spécifique de France Compétences — infrastructure réseau (n° 53224) — en cours d'instruction. Il n'est pas enregistré à ce jour." },
       { property: 'og:title', content: 'Certifications professionnelles RS — GALACTUS Digital' },
       { property: 'og:description', content: "Certifications professionnelles au Répertoire spécifique de France Compétences — GALACTUS Digital, territoires ultramarins." },
       { property: 'og:url', content: 'https://galactusdigital.com/certifications-rs' },
@@ -32,6 +32,11 @@ interface CertifRS {
   codeRS?: string
 }
 
+// 23/12/2026 — L'entrée « incidents-securite » (dossier n° 53693) a été retirée :
+// France Compétences a refusé son enregistrement par avis défavorable de la
+// Commission de la certification professionnelle du 15/12/2026, notifié le
+// 16/12/2026. Sa page a été supprimée et son URL sortie du sitemap. Ne la
+// réintroduire qu'après un nouveau dépôt effectif sur CertifPro.
 const CERTIFICATIONS_RS: CertifRS[] = [
   {
     slug: 'infrastructure-reseau',
@@ -40,14 +45,6 @@ const CERTIFICATIONS_RS: CertifRS[] = [
     domaine: 'Réseaux · NSF 326',
     statut: 'en-cours',
     codeRS: '53224',
-  },
-  {
-    slug: 'incidents-securite',
-    titre: "Détecter, analyser et traiter les incidents de sécurité d'un système d'information",
-    resume: "Surveiller un système d'information, analyser une intrusion à partir des traces réseau et système, qualifier une alerte et traiter un incident jusqu'au rétablissement du service. Accessible sans diplôme préalable.",
-    domaine: 'Cybersécurité · NSF 326',
-    statut: 'en-cours',
-    codeRS: '53693',
   },
 ]
 

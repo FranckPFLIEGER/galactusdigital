@@ -1,9 +1,16 @@
 // ─────────────────────────────────────────────────────────────────────────────
 // BanniereInstruction.tsx — Message public à l'attention des instructeurs et
-// auditeurs de France Compétences chargés d'examiner les deux dossiers de
-// certification déposés par GALACTUS Digital au Répertoire spécifique.
+// auditeurs de France Compétences chargés d'examiner le dossier de
+// certification déposé par GALACTUS Digital au Répertoire spécifique.
 //
-// Objet : donner, sur le site public, l'état exact des deux dossiers et les
+// 23/12/2026 — Le dossier n° 53693 « Détecter, analyser et traiter les incidents
+// de sécurité d'un système d'information » a fait l'objet d'un refus
+// d'enregistrement : avis défavorable de la Commission de la certification
+// professionnelle du 15/12/2026, notifié le 16/12/2026. Il est retiré de ce
+// composant, de la liste publique et du sitemap. Ne pas le réintroduire tant
+// qu'un nouveau dépôt n'a pas été effectué sur CertifPro.
+//
+// Objet : donner, sur le site public, l'état exact du dossier et les
 // engagements de l'organisme déposant — sans allégation anticipée
 // d'enregistrement (indicateur 1 du RNQ V2 : aucune communication susceptible
 // d'induire le public en erreur ; art. L.6113-6 du code du travail).
@@ -23,18 +30,11 @@ const DOSSIERS = [
     statut: "En cours d'instruction",
     href: '/certifications-rs/infrastructure-reseau',
   },
-  {
-    titre: "Détecter, analyser et traiter les incidents de sécurité d'un système d'information",
-    ref: 'Dossier n° 53693',
-    depot: 'Déposé sur CertifPro le 28 septembre 2026',
-    statut: "En cours d'instruction",
-    href: '/certifications-rs/incidents-securite',
-  },
 ]
 
 const ENGAGEMENTS = [
-  'Aucune des deux certifications n\'est présentée comme enregistrée : leur statut exact est publié sur leur page dédiée et mis à jour à chaque étape de la procédure.',
-  'Aucune offre de GALACTUS Digital n\'est publiée sur Mon Compte Formation et aucune formation du catalogue n\'est éligible au CPF. Le catalogue de formation prépare des certifications d\'éditeurs, distinctes des deux certifications déposées.',
+  'La certification déposée n\'est pas présentée comme enregistrée : son statut exact est publié sur sa page dédiée et mis à jour à chaque étape de la procédure.',
+  'Aucune offre de GALACTUS Digital n\'est publiée sur Mon Compte Formation et aucune formation du catalogue n\'est éligible au CPF. Le catalogue de formation prépare des certifications d\'éditeurs, distinctes de la certification déposée.',
   'Le jury de certification est constitué d\'un vivier de cinq membres externes, dont trois sont tirés au sort par session ; le président de l\'organisme en est statutairement exclu.',
   'Les données de promotions, attestations de besoin employeur et pièces d\'évaluation déposées à l\'appui des dossiers sont consignées au registre de suivi de l\'organisme et justifiables sur pièces.',
   'L\'organisme est certifié Qualiopi par Certifopac (accréditation Cofrac n° 5-0620, certificat n° 951711-1) et applique le Référentiel National Qualité dans sa version issue du décret n° 2026-728 du 1er août 2026.',
@@ -68,14 +68,14 @@ export function BanniereInstruction({ compact = false }: { compact?: boolean }) 
               À l'attention de France Compétences
             </div>
             <p style={{ fontSize: '0.86rem', color: 'rgba(255,255,255,0.65)', margin: 0, lineHeight: 1.65 }}>
-              Deux dossiers de certification professionnelle déposés par GALACTUS Digital sont
-              en cours d'examen au Répertoire spécifique. Leur statut exact, les pièces publiques
-              et nos engagements de non-anticipation d'enregistrement sont publiés sur nos pages
-              dédiées.
+              Un dossier de certification professionnelle déposé par GALACTUS Digital est
+              en cours d'examen au Répertoire spécifique. Son statut exact, les pièces publiques
+              et nos engagements de non-anticipation d'enregistrement sont publiés sur sa page
+              dédiée.
             </p>
           </div>
           <a href="/certifications-rs" className="btn-red" style={{ flexShrink: 0 }}>
-            État des dossiers <ArrowRight size={15} />
+            État du dossier <ArrowRight size={15} />
           </a>
         </div>
       </section>
@@ -105,14 +105,14 @@ export function BanniereInstruction({ compact = false }: { compact?: boolean }) 
         </div>
 
         <h2 className="section-h2-light" style={{ marginBottom: '0.5rem' }}>
-          État des deux dossiers de certification déposés
+          État du dossier de certification déposé
         </h2>
         <div className="g-rule" />
 
         <p style={{ fontSize: '0.95rem', color: 'rgba(255,255,255,0.72)', lineHeight: 1.85, maxWidth: '860px', margin: '0 0 2rem' }}>
           PFLIEGER SASU — enseigne GALACTUS Digital (SIRET 880 430 418 00017, NDA 11 75 59933 75,
-          certifié Qualiopi par Certifopac sous le certificat n° 951711-1) a déposé deux demandes
-          d'enregistrement au Répertoire spécifique. Cette page publie leur état réel, à
+          certifié Qualiopi par Certifopac sous le certificat n° 951711-1) a déposé une demande
+          d'enregistrement au Répertoire spécifique. Cette page publie son état réel, à
           destination des services instructeurs comme du public, afin qu'aucune communication de
           l'organisme ne puisse être lue comme une allégation d'enregistrement acquis.
           L'instructeur désigné par France Compétences est notre interlocuteur unique jusqu'à
@@ -120,7 +120,7 @@ export function BanniereInstruction({ compact = false }: { compact?: boolean }) 
           délais impartis.
         </p>
 
-        {/* Les deux dossiers */}
+        {/* Le dossier déposé */}
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(320px,1fr))', gap: '1.25rem', marginBottom: '2rem' }}>
           {DOSSIERS.map(d => (
             <a

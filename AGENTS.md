@@ -141,8 +141,13 @@ un contenu :
   `parcours.ts` existe mais doit rester vide tant que France Compétences n'a
   pas notifié sa décision : le renseigner fait apparaître le numéro de RS sur
   la carte du parcours. C'est le seul geste à faire le jour de la notification,
-  et il ne se fait pas avant. Les deux dossiers France Compétences sont
+  et il ne se fait pas avant. Le dossier n° 53224 (infrastructure réseau) est
   en cours d'instruction : rien n'est enregistré, et les pages le disent.
+  Le dossier n° 53693 (incidents de sécurité) a été **refusé** — avis
+  défavorable de la Commission de la certification professionnelle du
+  15/12/2026, notifié le 16/12/2026. Sa page, son entrée dans la liste RS et
+  son URL de sitemap ont été retirées le 23/12/2026 : ne rien réintroduire
+  tant qu'un nouveau dépôt n'a pas été effectué sur CertifPro.
 - **L'organisme ne vend pas à des particuliers qui se financeraient eux-mêmes.**
   Toute entrée en formation est adossée à un employeur ou à un financeur tiers
   (article 2 des CGV). Ne jamais réintroduire d'autofinancement particulier.

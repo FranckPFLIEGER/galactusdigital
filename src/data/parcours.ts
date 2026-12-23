@@ -73,8 +73,8 @@ export interface Parcours {
   /**
    * Certification du Répertoire spécifique que ce parcours prépare.
    *
-   * DORMANT AU 13/11/2026, ET IL DOIT LE RESTER. Les deux dossiers de
-   * GALACTUS Digital — n° 53224 et n° 53693 — sont déposés et en cours
+   * DORMANT AU 13/11/2026, ET IL DOIT LE RESTER. Le dossier de
+   * GALACTUS Digital — n° 53224 — est déposé et en cours
    * d'instruction : rien n'est enregistré. Afficher un numéro de RS dans un
    * parcours avant la notification de France Compétences, même assorti d'un
    * « en cours », laisserait croire à un enregistrement acquis et préjugerait

@@ -67,7 +67,6 @@ import { Route as FormationsBuildResumeAiRouteImport } from './routes/formations
 import { Route as FormationsBasesMaterielInformatiqueRouteImport } from './routes/formations/bases-materiel-informatique'
 import { Route as FormationsAiTechnicalPractitionerRouteImport } from './routes/formations/ai-technical-practitioner'
 import { Route as CertificationsRsInfrastructureReseauRouteImport } from './routes/certifications-rs/infrastructure-reseau'
-import { Route as CertificationsRsIncidentsSecuriteRouteImport } from './routes/certifications-rs/incidents-securite'
 
 const TemoignagesRoute = TemoignagesRouteImport.update({
   id: '/temoignages',
@@ -384,12 +383,6 @@ const CertificationsRsInfrastructureReseauRoute =
     path: '/certifications-rs/infrastructure-reseau',
     getParentRoute: () => rootRouteImport,
   } as any)
-const CertificationsRsIncidentsSecuriteRoute =
-  CertificationsRsIncidentsSecuriteRouteImport.update({
-    id: '/certifications-rs/incidents-securite',
-    path: '/certifications-rs/incidents-securite',
-    getParentRoute: () => rootRouteImport,
-  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -410,7 +403,6 @@ export interface FileRoutesByFullPath {
   '/rgpd': typeof RgpdRoute
   '/rse': typeof RseRoute
   '/temoignages': typeof TemoignagesRoute
-  '/certifications-rs/incidents-securite': typeof CertificationsRsIncidentsSecuriteRoute
   '/certifications-rs/infrastructure-reseau': typeof CertificationsRsInfrastructureReseauRoute
   '/formations/ai-technical-practitioner': typeof FormationsAiTechnicalPractitionerRoute
   '/formations/bases-materiel-informatique': typeof FormationsBasesMaterielInformatiqueRoute
@@ -471,7 +463,6 @@ export interface FileRoutesByTo {
   '/rgpd': typeof RgpdRoute
   '/rse': typeof RseRoute
   '/temoignages': typeof TemoignagesRoute
-  '/certifications-rs/incidents-securite': typeof CertificationsRsIncidentsSecuriteRoute
   '/certifications-rs/infrastructure-reseau': typeof CertificationsRsInfrastructureReseauRoute
   '/formations/ai-technical-practitioner': typeof FormationsAiTechnicalPractitionerRoute
   '/formations/bases-materiel-informatique': typeof FormationsBasesMaterielInformatiqueRoute
@@ -533,7 +524,6 @@ export interface FileRoutesById {
   '/rgpd': typeof RgpdRoute
   '/rse': typeof RseRoute
   '/temoignages': typeof TemoignagesRoute
-  '/certifications-rs/incidents-securite': typeof CertificationsRsIncidentsSecuriteRoute
   '/certifications-rs/infrastructure-reseau': typeof CertificationsRsInfrastructureReseauRoute
   '/formations/ai-technical-practitioner': typeof FormationsAiTechnicalPractitionerRoute
   '/formations/bases-materiel-informatique': typeof FormationsBasesMaterielInformatiqueRoute
@@ -596,7 +586,6 @@ export interface FileRouteTypes {
     | '/rgpd'
     | '/rse'
     | '/temoignages'
-    | '/certifications-rs/incidents-securite'
     | '/certifications-rs/infrastructure-reseau'
     | '/formations/ai-technical-practitioner'
     | '/formations/bases-materiel-informatique'
@@ -657,7 +646,6 @@ export interface FileRouteTypes {
     | '/rgpd'
     | '/rse'
     | '/temoignages'
-    | '/certifications-rs/incidents-securite'
     | '/certifications-rs/infrastructure-reseau'
     | '/formations/ai-technical-practitioner'
     | '/formations/bases-materiel-informatique'
@@ -718,7 +706,6 @@ export interface FileRouteTypes {
     | '/rgpd'
     | '/rse'
     | '/temoignages'
-    | '/certifications-rs/incidents-securite'
     | '/certifications-rs/infrastructure-reseau'
     | '/formations/ai-technical-practitioner'
     | '/formations/bases-materiel-informatique'
@@ -780,7 +767,6 @@ export interface RootRouteChildren {
   RgpdRoute: typeof RgpdRoute
   RseRoute: typeof RseRoute
   TemoignagesRoute: typeof TemoignagesRoute
-  CertificationsRsIncidentsSecuriteRoute: typeof CertificationsRsIncidentsSecuriteRoute
   CertificationsRsInfrastructureReseauRoute: typeof CertificationsRsInfrastructureReseauRoute
   FormationsAiTechnicalPractitionerRoute: typeof FormationsAiTechnicalPractitionerRoute
   FormationsBasesMaterielInformatiqueRoute: typeof FormationsBasesMaterielInformatiqueRoute
@@ -1231,13 +1217,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CertificationsRsInfrastructureReseauRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/certifications-rs/incidents-securite': {
-      id: '/certifications-rs/incidents-securite'
-      path: '/certifications-rs/incidents-securite'
-      fullPath: '/certifications-rs/incidents-securite'
-      preLoaderRoute: typeof CertificationsRsIncidentsSecuriteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
   }
 }
 
@@ -1260,8 +1239,6 @@ const rootRouteChildren: RootRouteChildren = {
   RgpdRoute: RgpdRoute,
   RseRoute: RseRoute,
   TemoignagesRoute: TemoignagesRoute,
-  CertificationsRsIncidentsSecuriteRoute:
-    CertificationsRsIncidentsSecuriteRoute,
   CertificationsRsInfrastructureReseauRoute:
     CertificationsRsInfrastructureReseauRoute,
   FormationsAiTechnicalPractitionerRoute:

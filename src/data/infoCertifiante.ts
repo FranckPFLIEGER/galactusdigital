@@ -140,12 +140,17 @@ const OVERRIDES: Record<string, Override> = {
       { libelle: 'CCNA Automation (ex-DevNet)', slug: 'devnet-associate' },
     ],
   },
-  // ── Cybersécurité — lien explicite avec la RS2 déposée
+  // ── Cybersécurité
   'cyberops': {
     passerelles: [
       'Suite directe de Cybersecurity Essentials ; accessible aux titulaires du CCNA ou d\'une expérience équivalente après positionnement',
-      'Les compétences de détection, d\'analyse et de traitement des incidents travaillées ici correspondent à celles de la certification « Détecter, analyser et traiter les incidents de sécurité d\'un système d\'information », dossier n° 53693 déposé par GALACTUS Digital au Répertoire spécifique le 28 septembre 2026 — en cours d\'instruction par France Compétences, sans équivalence automatique à ce stade',
-      'D\'autres organismes portent au Répertoire spécifique des certifications voisines sur l\'analyse des incidents de sécurité : leur statut est à vérifier sur le site de France Compétences, seul référentiel opposable',
+      // 23/12/2026 — Le dossier n° 53693 a été refusé par France Compétences
+      // (avis défavorable du 15/12/2026, notifié le 16/12). Les deux passerelles
+      // qui s'y rapportaient sont retirées : la première annonçait une
+      // correspondance avec une certification qui n'existe pas, la seconde
+      // renvoyait le lecteur vers les certifications voisines d'autres
+      // organismes — sans objet dès lors que GALACTUS Digital n'en porte plus.
+      'Le cours ne prépare à aucune certification enregistrée au Répertoire spécifique : il prépare à la certification Cisco Networking Academy et, en option, à l\'examen éditeur',
     ],
   },
   'ccnp-encor': {

@@ -67,6 +67,7 @@ import { Route as FormationsBuildResumeAiRouteImport } from './routes/formations
 import { Route as FormationsBasesMaterielInformatiqueRouteImport } from './routes/formations/bases-materiel-informatique'
 import { Route as FormationsAiTechnicalPractitionerRouteImport } from './routes/formations/ai-technical-practitioner'
 import { Route as CertificationsRsInfrastructureReseauRouteImport } from './routes/certifications-rs/infrastructure-reseau'
+import { Route as ActualitesSlugRouteImport } from './routes/actualites_.$slug'
 
 const TemoignagesRoute = TemoignagesRouteImport.update({
   id: '/temoignages',
@@ -383,6 +384,11 @@ const CertificationsRsInfrastructureReseauRoute =
     path: '/certifications-rs/infrastructure-reseau',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ActualitesSlugRoute = ActualitesSlugRouteImport.update({
+  id: '/actualites_/$slug',
+  path: '/actualites/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -403,6 +409,7 @@ export interface FileRoutesByFullPath {
   '/rgpd': typeof RgpdRoute
   '/rse': typeof RseRoute
   '/temoignages': typeof TemoignagesRoute
+  '/actualites/$slug': typeof ActualitesSlugRoute
   '/certifications-rs/infrastructure-reseau': typeof CertificationsRsInfrastructureReseauRoute
   '/formations/ai-technical-practitioner': typeof FormationsAiTechnicalPractitionerRoute
   '/formations/bases-materiel-informatique': typeof FormationsBasesMaterielInformatiqueRoute
@@ -463,6 +470,7 @@ export interface FileRoutesByTo {
   '/rgpd': typeof RgpdRoute
   '/rse': typeof RseRoute
   '/temoignages': typeof TemoignagesRoute
+  '/actualites/$slug': typeof ActualitesSlugRoute
   '/certifications-rs/infrastructure-reseau': typeof CertificationsRsInfrastructureReseauRoute
   '/formations/ai-technical-practitioner': typeof FormationsAiTechnicalPractitionerRoute
   '/formations/bases-materiel-informatique': typeof FormationsBasesMaterielInformatiqueRoute
@@ -524,6 +532,7 @@ export interface FileRoutesById {
   '/rgpd': typeof RgpdRoute
   '/rse': typeof RseRoute
   '/temoignages': typeof TemoignagesRoute
+  '/actualites_/$slug': typeof ActualitesSlugRoute
   '/certifications-rs/infrastructure-reseau': typeof CertificationsRsInfrastructureReseauRoute
   '/formations/ai-technical-practitioner': typeof FormationsAiTechnicalPractitionerRoute
   '/formations/bases-materiel-informatique': typeof FormationsBasesMaterielInformatiqueRoute
@@ -586,6 +595,7 @@ export interface FileRouteTypes {
     | '/rgpd'
     | '/rse'
     | '/temoignages'
+    | '/actualites/$slug'
     | '/certifications-rs/infrastructure-reseau'
     | '/formations/ai-technical-practitioner'
     | '/formations/bases-materiel-informatique'
@@ -646,6 +656,7 @@ export interface FileRouteTypes {
     | '/rgpd'
     | '/rse'
     | '/temoignages'
+    | '/actualites/$slug'
     | '/certifications-rs/infrastructure-reseau'
     | '/formations/ai-technical-practitioner'
     | '/formations/bases-materiel-informatique'
@@ -706,6 +717,7 @@ export interface FileRouteTypes {
     | '/rgpd'
     | '/rse'
     | '/temoignages'
+    | '/actualites_/$slug'
     | '/certifications-rs/infrastructure-reseau'
     | '/formations/ai-technical-practitioner'
     | '/formations/bases-materiel-informatique'
@@ -767,6 +779,7 @@ export interface RootRouteChildren {
   RgpdRoute: typeof RgpdRoute
   RseRoute: typeof RseRoute
   TemoignagesRoute: typeof TemoignagesRoute
+  ActualitesSlugRoute: typeof ActualitesSlugRoute
   CertificationsRsInfrastructureReseauRoute: typeof CertificationsRsInfrastructureReseauRoute
   FormationsAiTechnicalPractitionerRoute: typeof FormationsAiTechnicalPractitionerRoute
   FormationsBasesMaterielInformatiqueRoute: typeof FormationsBasesMaterielInformatiqueRoute
@@ -1217,6 +1230,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CertificationsRsInfrastructureReseauRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/actualites_/$slug': {
+      id: '/actualites_/$slug'
+      path: '/actualites/$slug'
+      fullPath: '/actualites/$slug'
+      preLoaderRoute: typeof ActualitesSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -1239,6 +1259,7 @@ const rootRouteChildren: RootRouteChildren = {
   RgpdRoute: RgpdRoute,
   RseRoute: RseRoute,
   TemoignagesRoute: TemoignagesRoute,
+  ActualitesSlugRoute: ActualitesSlugRoute,
   CertificationsRsInfrastructureReseauRoute:
     CertificationsRsInfrastructureReseauRoute,
   FormationsAiTechnicalPractitionerRoute:

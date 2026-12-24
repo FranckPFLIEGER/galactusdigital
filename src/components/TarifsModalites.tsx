@@ -88,8 +88,8 @@ export function TarifsModalites({ slug }: { slug: string }) {
           {MENTION_PRIX_COURTE}
           {/* 31/10/2026 : le voucher sort du prix partout. Une valeur > 0 ne veut plus
               dire « compris » mais « une option existe ». */}
-          {voucher > 0 && " Examen en option : le voucher d'examen surveillé Pearson VUE n'est pas compris dans ce tarif, il est ajouté au devis sur demande."}
-          {voucher === 0 && f.modalites.includes('E-learning') && " Le tarif e-learning comprend le badge et le certificat Cisco Networking Academy."}
+          {f.editeur === 'Cisco Networking Academy' && f.modalites.includes('E-learning') && " Le tarif e-learning comprend le badge et le certificat Cisco Networking Academy."}
+          {voucher > 0 && " Examen en option : le voucher d'examen de certification n'est pas compris dans ce tarif, il est ajouté au devis sur demande."}
         </p>
 
         {/* Quand la fiche propose les deux modalités, le lecteur voit côte à côte un

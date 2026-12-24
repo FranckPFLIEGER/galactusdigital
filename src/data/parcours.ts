@@ -126,7 +126,7 @@ export const PARCOURS: Parcours[] = [
         intention: 'Élargir vers le matériel et le réseau pour évoluer en technicien.',
         etapes: [
           { titre: 'IT Essentials', slug: 'it-essentials', heures: 70, nouveau: true },
-          { titre: 'Networking Essentials', slug: 'networking-essentials', heures: 35 },
+          { titre: 'Networking Essentials', slug: 'networking-essentials', heures: 70 },
         ],
       },
     ],
@@ -156,7 +156,7 @@ export const PARCOURS: Parcours[] = [
         modalite: "100 % à distance, à votre rythme — e-learning tutoré, un tuteur certifié vous suit module par module",
         titre: 'Bloc 1 — Les fondamentaux réseau',
         intention: 'Comprendre une architecture réseau et la manipuler en Packet Tracer.',
-        etapes: [{ titre: 'Networking Essentials', slug: 'networking-essentials', heures: 35 }],
+        etapes: [{ titre: 'Networking Essentials', slug: 'networking-essentials', heures: 70 }],
       },
       {
         rang: 2,
@@ -224,7 +224,7 @@ export const PARCOURS: Parcours[] = [
         titre: 'Bloc 1 — Le socle défensif',
         intention: 'Réseau puis principes de sécurité : la séquence exigée par le blueprint Cisco.',
         etapes: [
-          { titre: 'Networking Essentials', slug: 'networking-essentials', heures: 35 },
+          { titre: 'Networking Essentials', slug: 'networking-essentials', heures: 70 },
           { titre: 'Cybersecurity Essentials', slug: 'cybersecurity-essentials', heures: 30 },
         ],
       },
@@ -271,7 +271,7 @@ export const PARCOURS: Parcours[] = [
         titre: 'Bloc 1 — Réseau et code',
         intention: 'Les deux jambes du métier, menées en parallèle.',
         etapes: [
-          { titre: 'Networking Essentials', slug: 'networking-essentials', heures: 35 },
+          { titre: 'Networking Essentials', slug: 'networking-essentials', heures: 70 },
           { titre: 'Python Essentials 1', slug: 'python-essentials-1', heures: 40 },
         ],
       },

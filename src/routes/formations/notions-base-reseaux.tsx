@@ -127,7 +127,7 @@ const DATA = {
     organisme:  'Cisco Networking Academy',
     format:     '17 modules, 13 laboratoires, activités interactives et test final',
     score:      'Selon barème Cisco Networking Academy',
-    note: 'Ce cours fait partie du parcours Cybersecurity Career Path et s\'aligne sur la certification CCST Cybersecurity. Cours suivant recommandé : Networking Essentials (35 h), puis le cursus CCNA.',
+    note: 'Ce cours fait partie du parcours Cybersecurity Career Path et s\'aligne sur la certification CCST Cybersecurity. Cours suivant recommandé : Networking Essentials (70 h), puis le cursus CCNA.',
   },
 
   // Méthodes pédagogiques

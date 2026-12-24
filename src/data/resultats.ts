@@ -76,7 +76,7 @@ export const METHODE_CALCUL: { libelle: string; formule: string; source: string 
       'séparément et en option. Les apprenants formés mais non ' +
       'présentés à l\'examen sont exclus du dénominateur — ce taux ne doit donc pas être lu ' +
       'comme un taux d\'obtention rapporté aux entrants.',
-    source: 'Attestations de réussite des éditeurs (Cisco Networking Academy, Juniper Networks)',
+    source: 'Attestations de réussite Cisco Networking Academy',
   },
   {
     libelle: 'Taux d\'abandon',

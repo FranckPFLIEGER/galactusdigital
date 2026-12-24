@@ -366,7 +366,7 @@ export const FORMATIONS: Formation[] = [
     titre: 'Networking Essentials',
     titreLong: 'Networking Essentials — Fondamentaux des réseaux',
     editeur: 'Cisco Networking Academy', famille: 'CCNA et CCNP',
-    niveau: 'Fondamental', duree: '35 heures', dureeJours: 4,
+    niveau: 'Fondamental', duree: '70 heures', dureeJours: 9,
     certification: 'Cisco Networking Essentials Certificat',
     examCode: '',
     modalites: ['E-learning'],
@@ -538,7 +538,7 @@ export const FORMATIONS: Formation[] = [
     description: 'Le langage Python depuis zéro, sans aucun prérequis en programmation : types de données et opérateurs, conditions et boucles, fonctions et portée des variables, listes, tuples, dictionnaires, chaînes de caractères, lecture et écriture de fichiers, gestion des erreurs. Préparation à la certification PCEP-30-02 de l\'OpenEDG Python Institute, avec exercices de code à chaque module.',
     prix: { presentiel: null, foad: null, elearning: 440 },
     prixPublicElearning: true,
-    voucher: 0,
+    voucher: 1, // 24/12/2026 : voucher fourni sur demande (décision de Franck). Valeur > 0 = « une option existe » ; montant non publié.
   },
   {
     slug: 'python-essentials-2',
@@ -553,7 +553,7 @@ export const FORMATIONS: Formation[] = [
     description: 'La suite de Python Essentials 1, pour écrire du code que d\'autres pourront reprendre : programmation orientée objet, héritage et polymorphisme, modules et paquets, hiérarchie des exceptions, itérateurs et générateurs, fonctions lambda et programmation fonctionnelle, décorateurs, manipulation avancée de fichiers. Préparation à la certification PCAP-31-03 de l\'OpenEDG Python Institute.',
     prix: { presentiel: null, foad: null, elearning: 440 },
     prixPublicElearning: true,
-    voucher: 0,
+    voucher: 1, // 24/12/2026 : voucher fourni sur demande (décision de Franck). Valeur > 0 = « une option existe » ; montant non publié.
   },
   {
     slug: 'devnet-associate',
@@ -673,7 +673,7 @@ export const FORMATIONS: Formation[] = [
     description: 'Linux en autonomie sur un poste comme sur un serveur : arborescence des fichiers et navigation en ligne de commande, droits et propriétés, gestion des utilisateurs et des groupes, processus et services, paquets logiciels, réseau et pare-feu, redirections et enchaînement de commandes, écriture de scripts Bash. Préparation à la certification LPI 010-160 Linux Essentials.',
     prix: { presentiel: null, foad: null, elearning: 440 },
     prixPublicElearning: true,
-    voucher: 0,
+    voucher: 1, // 24/12/2026 : voucher fourni sur demande (décision de Franck). Valeur > 0 = « une option existe » ; montant non publié.
   },
 
   // ── CISCO — Data & Analytics, rattaché à Intelligence artificielle le 13/11/2026 ───────────────────────────────────────────────
@@ -951,7 +951,10 @@ export function getSanctionCourte(f: Formation): string {
   if (f.editeur === 'Cisco Networking Academy' && !f.voucher) {
     return 'Badge et certificat Cisco Networking Academy'
   }
-  return f.voucher ? 'Certification comprise' : 'Certification en option'
+  // 24/12/2026 : affichait « Certification comprise » dans le méga-menu dès qu'un
+  // voucher existait, contrairement à la décision du 31/10/2026 (voucher compris
+  // dans aucun tarif). Une option d'examen s'annonce comme telle.
+  return f.voucher ? 'Examen en option' : 'Certification en option'
 }
 
 /**
@@ -966,7 +969,7 @@ export function getSanctionCourte(f: Formation): string {
  */
 export function getMentionCertification(f: Formation): string {
   if (f.editeur === 'Cisco Networking Academy' && !f.voucher) return ''
-  if (f.voucher) return 'Examen en option — voucher Pearson VUE ajouté au devis sur demande'
+  if (f.voucher) return 'Examen en option — voucher ajouté au devis sur demande'
   // Parcours vendu sur devis : le voucher y est intégré, mais aucun montant n'est
   // publié puisqu'aucun prix ne l'est. Sans ce cas, le JNCIA-Junos affichait
   // « certification en option » alors que sa fiche annonce l'inverse.

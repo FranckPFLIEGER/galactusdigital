@@ -56,7 +56,7 @@ const DATA = {
     "Supports de cours officiels LPI inclus (version numérique Cisco Networking Academy)",
     "Certification LPI Linux Essentials (010-160) envoyée par mail à l'issue du parcours",
     "Attestation de formation, de présence et plan de travail individuel (Circ. DGEFP/MOC/2026/30 Art. 3)",
-    "Préparation complète à l'examen de certification de l'éditeur, passé séparément et en option",
+    "Préparation complète à l'examen de certification de l'éditeur, proposé en option — voucher ajouté au devis sur demande",
   ],
 }
 

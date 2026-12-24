@@ -149,7 +149,7 @@ function FoadPage() {
               <div>
                 <h3 style={{ fontFamily: 'var(--font-title)', fontSize: '0.90rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.06em', color: 'rgba(255,255,255,0.5)', marginBottom: '1rem' }}>Caractéristiques</h3>
                 <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
-                  {['Groupes de 4 à 12 participants maximum','Formateur certifié officiel éditeur','Sessions live WEBEX (synchrone)','Maquette Junos à distance incluse','Supports de cours officiels inclus','Feuilles de présence numériques','Examen final Cisco Networking Academy intégré — certificat et badge Credly compris','Certification éditeur en option — voucher ajouté au devis sur demande','Attestation de formation et de présence','Éligible OPCO, aides régionales DOM','Test de connexion organisé avant démarrage'].map((item, i) => (
+                  {['Groupes de 4 à 12 participants maximum','Formateur certifié officiel éditeur','Sessions live WEBEX (synchrone)','Maquette Junos à distance incluse','Supports de cours officiels inclus','Feuilles de présence numériques','Certification éditeur en option — voucher ajouté au devis sur demande','Attestation de formation et de présence','Éligible OPCO, aides régionales DOM','Test de connexion organisé avant démarrage'].map((item, i) => (
                     <li key={i} style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem', fontSize: '0.88rem', color: 'rgba(255,255,255,0.70)' }}>
                       <CheckCircle size={16} color="#E41F26" style={{ flexShrink: 0, marginTop: '2px' }} />{item}
                     </li>
@@ -221,7 +221,7 @@ function FoadPage() {
               <div>
                 <h3 style={{ fontFamily: 'var(--font-title)', fontSize: '0.90rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.06em', color: 'var(--g-black)', marginBottom: '1rem' }}>Caractéristiques</h3>
                 <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
-                  {['Groupes de 4 à 15 participants','Formateur certifié dédié à votre groupe','Programme entièrement personnalisé','Sessions live WEBEX aux horaires de votre choix','Supports de cours officiels éditeurs inclus','Accès à la maquette Junos inclus','Examen final Cisco Networking Academy intégré — certificat et badge Credly compris','Certification éditeur en option — voucher ajouté au devis sur demande','Attestation de formation et de présence','Financement via OPCO ou plan de développement des compétences'].map((item, i) => (
+                  {['Groupes de 4 à 15 participants','Formateur certifié dédié à votre groupe','Programme entièrement personnalisé','Sessions live WEBEX aux horaires de votre choix','Supports de cours officiels éditeurs inclus','Accès à la maquette Junos inclus','Certification éditeur en option — voucher ajouté au devis sur demande','Attestation de formation et de présence','Financement via OPCO ou plan de développement des compétences'].map((item, i) => (
                     <li key={i} style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem', fontSize: '0.88rem', color: '#4a4a48' }}>
                       <CheckCircle size={16} color="#E41F26" style={{ flexShrink: 0, marginTop: '2px' }} />{item}
                     </li>

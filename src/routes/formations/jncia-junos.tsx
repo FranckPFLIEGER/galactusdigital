@@ -1,3 +1,8 @@
+// 24/12/2026 — Voucher aligné sur la règle du 31/10/2026 (examen en option, voucher
+// ajouté au devis sur demande). Trace d'audit : de la publication de la fiche
+// (05/10/2026, commit 7ee63e4) au 24/12/2026, elle annonçait le voucher compris.
+// C'est l'offre sous laquelle a été vendue la session d'octobre 2026 (devis signé
+// le 24/09/2026, voucher inclus) : l'historique Git en fait foi.
 import { createFileRoute } from '@tanstack/react-router'
 import { SchemaCours } from '../../components/SchemaCours'
 import { Header } from '../../components/Header'
@@ -31,7 +36,7 @@ const DATA = {
   groupeMin: 1,
   groupeMax: 8,
   lieux: ['Martinique', 'Guadeloupe', 'Paris'],
-  description: `Premier niveau du parcours de certification Juniper, JNCIA-Junos valide la capacité à exploiter un équipement fonctionnant sous Junos OS. La formation couvre l'architecture du système et la séparation du plan de contrôle et du plan de transfert, l'interface en ligne de commande, le cycle configuration candidate / commit / rollback, les interfaces physiques et logiques, les tables de routage et le routage statique et OSPF, les politiques de routage et les filtres pare-feu sans état, enfin la supervision, la journalisation et le dépannage. Les 35 heures se répartissent en 14 heures d'apports théoriques et 21 heures de travaux pratiques et d'évaluation, soit dix-sept laboratoires conduits sur une maquette Junos. La formation prépare à l'examen Juniper JN0-106, passé chez Pearson VUE : 90 minutes, 65 questions à choix multiples, en anglais. Le voucher d'examen est compris dans le prix du devis — GALACTUS Digital le prend en charge et vous remet le code.`,
+  description: `Premier niveau du parcours de certification Juniper, JNCIA-Junos valide la capacité à exploiter un équipement fonctionnant sous Junos OS. La formation couvre l'architecture du système et la séparation du plan de contrôle et du plan de transfert, l'interface en ligne de commande, le cycle configuration candidate / commit / rollback, les interfaces physiques et logiques, les tables de routage et le routage statique et OSPF, les politiques de routage et les filtres pare-feu sans état, enfin la supervision, la journalisation et le dépannage. Les 35 heures se répartissent en 14 heures d'apports théoriques et 21 heures de travaux pratiques et d'évaluation, soit dix-sept laboratoires conduits sur une maquette Junos. La formation prépare à l'examen Juniper JN0-106, passé chez Pearson VUE : 90 minutes, 65 questions à choix multiples, en anglais. Examen en option : le voucher d'examen est ajouté au devis sur demande — GALACTUS Digital le commande et vous remet le code.`,
   objectifs: [
     "Identifier l'architecture de Junos OS et la séparation du plan de contrôle et du plan de transfert",
     "Naviguer dans la CLI Junos en mode opérationnel et en mode configuration",
@@ -105,7 +110,7 @@ const DATA = {
     organisme: 'HPE Networking Certification (ex-Juniper) — Pearson VUE',
     format: '65 questions à choix multiples',
     score: 'Défini par Juniper (variable)',
-    note: `L'examen JN0-106 porte sur Junos OS 21.2 et délivre la certification JNCIA-Junos, valable trois ans. Le programme Juniper Networks Certification a été renommé HPE Networking Certification Program le 15 septembre 2026 ; le code d'examen et l'intitulé de la certification restent inchangés (source : Pearson VUE, relevé le 29 octobre 2026). Il constitue le niveau associé du parcours Juniper et ouvre l'accès aux niveaux spécialiste (JNCIS). Il s'agit d'une certification éditeur : elle n'est enregistrée ni au Répertoire national des certifications professionnelles ni au Répertoire spécifique, et n'est donc pas mobilisable sur MonCompteFormation. Le voucher d'examen officiel est compris dans le prix du devis.`,
+    note: `L'examen JN0-106 porte sur Junos OS 21.2 et délivre la certification JNCIA-Junos, valable trois ans. Le programme Juniper Networks Certification a été renommé HPE Networking Certification Program le 15 septembre 2026 ; le code d'examen et l'intitulé de la certification restent inchangés (source : Pearson VUE, relevé le 29 octobre 2026). Il constitue le niveau associé du parcours Juniper et ouvre l'accès aux niveaux spécialiste (JNCIS). Il s'agit d'une certification éditeur : elle n'est enregistrée ni au Répertoire national des certifications professionnelles ni au Répertoire spécifique, et n'est donc pas mobilisable sur MonCompteFormation. Examen en option : le voucher d'examen officiel est ajouté au devis sur demande.`,
   },
   // Domaines de l'examen JN0-106, repris du flyer d'examen publié par Juniper.
   // Intitulés laissés en anglais : ce sont ceux du référentiel, et un candidat les

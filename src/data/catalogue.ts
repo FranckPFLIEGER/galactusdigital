@@ -707,6 +707,7 @@ export const FORMATIONS: Formation[] = [
     niveau: 'Fondamental', duree: '35 heures', dureeJours: 5,
     certification: 'Junos, Associate (JNCIA-Junos)',
     examCode: 'JN0-106',
+    voucher: 1, // 24/12/2026 : examen en option, voucher ajouté au devis sur demande (règle du 31/10/2026). Montant non publié.
     modalites: ['FOAD'],
     description: "Premier niveau du parcours de certification Juniper, et la porte d'entrée vers un second constructeur après Cisco : architecture modulaire de Junos OS et séparation des plans de contrôle et de données, interface en ligne de commande et modes de configuration, hiérarchie candidate et validation des changements, interfaces réseau, routage statique et OSPF, politiques de routage et filtres de pare-feu, supervision, journalisation et dépannage. Préparation à l'examen JN0-106.",
     prix: { presentiel: null, foad: null, elearning: null },
@@ -974,7 +975,9 @@ export function getMentionCertification(f: Formation): string {
   // publié puisqu'aucun prix ne l'est. Sans ce cas, le JNCIA-Junos affichait
   // « certification en option » alors que sa fiche annonce l'inverse.
   const aucunPrixPublie = !f.prix || (!f.prix.presentiel && !f.prix.foad && !f.prix.elearning)
-  if (aucunPrixPublie) return 'Certification officielle comprise dans le devis'
+  // 24/12/2026 : ce cas servait au JNCIA-Junos (voucher compris dans le devis) ; le
+  // JNCIA déclare désormais un voucher en option et passe par la ligne ci-dessus.
+  if (aucunPrixPublie) return 'Examen en option — voucher ajouté au devis sur demande'
   // Le voucher n'est compris dans aucun tarif (décision du 31 octobre 2026) :
   // les prix rémunèrent la formation seule et le candidat acquiert son voucher
   // Pearson VUE séparément. Si une fiche affirme l'inverse, c'est elle qui a tort.

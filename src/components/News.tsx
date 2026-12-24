@@ -12,10 +12,16 @@ const articles = [
   {
     date: 'Décembre 2026',
     title: "Tech @n Nou 2026 : nous sommes intervenus sur la formation IT à l'ère de l'IA",
-    desc: "L'Agence du numérique dans le secteur public de Guadeloupe (ADNSP) a tenu la troisième édition de Tech @n Nou le mardi 8 décembre 2026 au Casino du Gosier, sur le thème « Résilience & Souveraineté ». GALACTUS Digital y est intervenu à 14 h sur la formation IT à l'ère de l'IA, aux côtés de l'ANCT, du Centre de gestion de la fonction publique territoriale de Guadeloupe, de l'ACCYB, de Bitdefender, d'Arpège, de Canal+ Business Telecom, de Karu Data, de SGH Antilles, d'Infinity Technology et de WIMI. Notre intervention expose ce que l'IA change à la formation IT, sur la base de sources publiques datées et citées une à une : 39 % des compétences clés des salariés vont changer d'ici 2030 selon le Forum économique mondial ; en France, 54 % des salariés utilisent déjà l'IA générative au travail mais 25 % seulement s'y sont formés, selon le baromètre Cegos 2026 ; encadrée, l'IA double les progrès des apprenants, alors que sans garde-fous les notes d'examen sont 17 % plus basses qu'en son absence, d'après les essais contrôlés publiés dans Scientific Reports et dans PNAS en 2025 ; 92 % des employeurs interrogés par Pearson en 2026 exigent ou privilégient la certification. Le volet ultramarin est traité à part : 20 % des habitants des DOM sont en difficulté avec le numérique contre 15 % dans l'Hexagone, et près d'un recrutement sur deux est jugé difficile en Guadeloupe comme en Martinique. Ce que nous en retenons pour notre offre : le réseau et la sécurité représentent 90 % de l'examen CCNA 2.0 applicable au 3 février 2027, l'IA s'ajoute au programme sans s'y substituer, et la compétence continue de se prouver par une certification. Le support complet, sources et méthode comprises, est publié ci-dessous. Il a été mis à jour le 24 décembre 2026 sur un seul point : la durée du cours AI Technical Practitioner, alignée sur notre catalogue (40 heures).",
+    desc: "L'Agence du numérique dans le secteur public de Guadeloupe (ADNSP) a tenu la troisième édition de Tech @n Nou le mardi 8 décembre 2026 au Casino du Gosier, sur le thème « Résilience & Souveraineté ». GALACTUS Digital y est intervenu à 14 h sur la formation IT à l'ère de l'IA, aux côtés de l'ANCT, du Centre de gestion de la fonction publique territoriale de Guadeloupe, de l'ACCYB, de Bitdefender, d'Arpège, de Canal+ Business Telecom, de Karu Data, de SGH Antilles, d'Infinity Technology et de WIMI. Notre intervention expose ce que l'IA change à la formation IT, sur la base de sources publiques datées et citées une à une : 39 % des compétences clés des salariés vont changer d'ici 2030 selon le Forum économique mondial ; en France, 54 % des salariés utilisent déjà l'IA générative au travail mais 25 % seulement s'y sont formés, selon le baromètre Cegos 2026 ; encadrée, l'IA double les progrès des apprenants, alors que sans garde-fous les notes d'examen sont 17 % plus basses qu'en son absence, d'après les essais contrôlés publiés dans Scientific Reports et dans PNAS en 2025 ; 92 % des employeurs interrogés par Pearson en 2026 exigent ou privilégient la certification. Le volet ultramarin est traité à part : 20 % des habitants des DOM sont en difficulté avec le numérique contre 15 % dans l'Hexagone, et près d'un recrutement sur deux est jugé difficile en Guadeloupe comme en Martinique. Ce que nous en retenons pour notre offre : le réseau et la sécurité représentent 90 % de l'examen CCNA 2.0 applicable au 3 février 2027, l'IA s'ajoute au programme sans s'y substituer, et la compétence continue de se prouver par une certification. Le support complet, sources et méthode comprises, est publié ci-dessous. Il a été mis à jour le 24 décembre 2026 sur un seul point : la durée du cours AI Technical Practitioner, alignée sur notre catalogue (40 heures). Affiche et programme : ADNSP Guadeloupe.",
     tag: 'Intervention',
-    image: '/actu/tech-an-nou-2026.png',
+    // Affiche et programme : visuels officiels de l'ADNSP, repris de la page de
+    // l'événement (adnsp.fr/tech-an-nou-2026), crédités dans le texte. Le
+    // programme est la preuve de participation : il porte le créneau de 14 h.
+    image: '/actu/tech-an-nou-2026-affiche.webp',
+    imageAlt: "Affiche de Tech @n Nou 2026, 3e édition, organisée par l'ADNSP Guadeloupe : mardi 8 décembre 2026, de 9 h à 18 h 30, au Casino du Gosier. Partenaires : CDG 971, ANCT, Bitdefender, ACCYB, Canal+, Arpège, GALACTUS Digital, Wimi et Infinity Technology.",
     pdf: '/docs/tech-an-nou-2026-formation-it-ia.pdf',
+    link: '/actu/tech-an-nou-2026-programme.webp',
+    linkLabel: 'Voir le programme officiel (ADNSP)',
   },
   // Veille du 30 octobre 2026 — parution du guide de lecture V10. Il était en tête
   // pendant la période transitoire ; passé en 2e position le 24/12/2026.
@@ -138,7 +144,7 @@ export function News() {
               <div className="news-tag">{a.tag}</div>
               {a.image && (
                 <div className="news-image">
-                  <img src={a.image} alt={a.title} loading="lazy" />
+                  <img src={a.image} alt={a.imageAlt || a.title} loading="lazy" />
                 </div>
               )}
               <div className="news-date">{a.date}</div>

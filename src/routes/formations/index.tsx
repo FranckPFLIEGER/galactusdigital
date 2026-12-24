@@ -244,7 +244,7 @@ function FormationsPage() {
                 // compte désormais les éditeurs du catalogue, sans seuil. 12/11/2026.
                 [String(new Set(FORMATIONS.map(f => f.editeur)).size), "éditeurs officiels"],
                 [String(nbFamilles), "familles"],
-                ["100 %", "de réussite parmi les présentés à l'examen"],
+                ["100 %", "de réussite à l'examen final des cours Cisco Networking Academy"],
               ].map(([num, lbl]) => (
                 <div key={lbl}>
                   <div style={{ fontFamily: "var(--font-title)", fontSize: "1.8rem", fontWeight: 700, color: "var(--g-red)", lineHeight: 1 }}>{num}</div>

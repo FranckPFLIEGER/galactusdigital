@@ -270,7 +270,7 @@ function BuildResumeAiPage() {
         </section>
 
         {/* ── Modalités & tarifs ── */}
-        <TarifsModalites slug="introduction-ia-moderne" />
+        <TarifsModalites slug="build-resume-ai" />
 
         {/* ── Description ── */}
         <section style={{ background: 'var(--g-offwhite)', padding: '4rem 2rem' }}>
@@ -484,7 +484,7 @@ function BuildResumeAiPage() {
           }
         `}</style>
         {/* ── Information du public — RNQ V2 indicateurs 1, 2 et 3 ── */}
-        <InfoCertifiante slug="introduction-ia-moderne" />
+        <InfoCertifiante slug="build-resume-ai" />
 
       </main>
       <Footer />

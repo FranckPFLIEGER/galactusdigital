@@ -13,8 +13,8 @@ const reasons: { num: string; title: string; desc: string; lien?: { label: strin
   },
   {
     num: '03',
-    title: 'Taux de réussite aux examens',
-    desc: "Notre ingénierie pédagogique est conçue pour maximiser la réussite. Sur la période 2023-2025, 100 % des candidats effectivement présentés à l'examen ont obtenu la certification visée — modalités de calcul et pièces justificatives publiées sur la page ",
+    title: 'Réussite aux examens de cours',
+    desc: "Notre ingénierie pédagogique est conçue pour maximiser la réussite. Sur la période 2023-2025, 100 % des candidats présentés à l'examen final des cours Cisco Networking Academy l'ont réussi — modalités de calcul et pièces justificatives publiées sur la page ",
     lien: { label: 'Démarche qualité', href: '/demarche-qualite' },
   },
   {

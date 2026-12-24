@@ -70,8 +70,10 @@ export const METHODE_CALCUL: { libelle: string; formule: string; source: string 
   {
     libelle: 'Taux de réussite parmi les candidats présentés',
     formule:
-      'Nombre de candidats ayant obtenu la certification visée ÷ nombre de candidats ' +
-      'effectivement présentés à l\'épreuve, sur la période. Les apprenants formés mais non ' +
+      'Nombre de candidats ayant réussi l\'examen final du cours Cisco Networking Academy ÷ ' +
+      'nombre de candidats effectivement présentés à cet examen, sur la période. Ce taux ne ' +
+      'porte pas sur les examens de certification des éditeurs (Pearson VUE, Certiport), passés ' +
+      'séparément et en option. Les apprenants formés mais non ' +
       'présentés à l\'examen sont exclus du dénominateur — ce taux ne doit donc pas être lu ' +
       'comme un taux d\'obtention rapporté aux entrants.',
     source: 'Attestations de réussite des éditeurs (Cisco Networking Academy, Juniper Networks)',
@@ -343,7 +345,7 @@ export function getTauxObtention(slug: string): TauxObtentionAffichage {
         'impression de représentativité qu\'il n\'a pas. Le décompte brut, lui, est exact et ' +
         'justifié sur pièces : relevés et attestations de l\'éditeur. ' +
         `Résultats consolidés tous dispositifs confondus : ${RESULTATS_TOTAL_FORMES} candidats ` +
-        'formés sur 2023-2025, 100 % de réussite parmi les candidats présentés à l\'examen.',
+        'formés sur 2023-2025, 100 % de réussite à l\'examen final des cours Cisco Networking Academy parmi les candidats présentés.',
     }
   }
   if (t && t.presentes > 0) {
@@ -370,7 +372,7 @@ export function getTauxObtention(slug: string): TauxObtentionAffichage {
       'Aucune donnée consolidée n\'est publiée à ce jour pour cette certification prise isolément : ' +
       'nous préférons l\'écrire plutôt que de reporter le taux global, ce qui induirait le public en erreur. ' +
       `Résultats consolidés tous dispositifs confondus : ${RESULTATS_TOTAL_FORMES} candidats formés sur 2023-2025, ` +
-      '100 % de réussite parmi les candidats présentés à l\'examen. ' +
+      '100 % de réussite à l\'examen final des cours Cisco Networking Academy parmi les candidats présentés. ' +
       'Méthode de calcul et périmètre publiés sur la page Démarche qualité.',
   }
 }

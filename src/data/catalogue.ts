@@ -95,6 +95,16 @@ export interface Formation {
   titre: string                // Titre court affiché en navigation et catalogue
   titreLong: string            // Titre complet de la fiche
   editeur: string              // Cisco Networking Academy | Juniper Networks
+  /**
+   * Organisme qui DÉLIVRE la certification visée, lorsqu'il diffère de l'éditeur du
+   * cours (ajouté le 24/12/2026). Le cours vient de la Cisco Networking Academy, mais
+   * la certification CCNA, CCNP, CCNA Cybersecurity, CCNA Automation ou CCST est
+   * délivrée par Cisco à l'issue de l'examen surveillé ; PCEP et PCAP par l'OpenEDG
+   * Python Institute ; Linux Essentials par le Linux Professional Institute. Affiché
+   * dans le bloc « Certification visée » (indicateur 3) : ne jamais y attribuer une
+   * certification à un organisme qui ne la délivre pas.
+   */
+  delivrePar?: string
   famille: string              // Sous-catégorie pour regroupement
   niveau: Niveau
   duree: string                // Ex: "70 heures"
@@ -324,6 +334,7 @@ export const FORMATIONS: Formation[] = [
     slug: 'support-informatique-essentiels',
     titre: 'Essentiels du support informatique',
     titreLong: 'Essentiels du support informatique — Préparation CCST IT Support',
+    delivrePar: 'Cisco, à l\'issue de l\'examen surveillé Certiport',
     editeur: 'Cisco Networking Academy', famille: 'Socle & Reconversion',
     niveau: 'Fondamental', duree: '56 heures', dureeJours: 7,
     certification: 'Cisco Certified Support Technician (CCST) IT Support',
@@ -368,6 +379,7 @@ export const FORMATIONS: Formation[] = [
     slug: 'ccna-itn',
     titre: 'CCNA v2.0 — ITN (1/3)',
     titreLong: 'CCNA Introduction aux réseaux (Module 1/3)',
+    delivrePar: 'Cisco, à l\'issue de l\'examen surveillé Pearson VUE',
     editeur: 'Cisco Networking Academy', famille: 'CCNA et CCNP',
     niveau: 'Fondamental', duree: '70 heures', dureeJours: 9,
     certification: 'Cisco CCNA v2.0 200-301',
@@ -382,6 +394,7 @@ export const FORMATIONS: Formation[] = [
     slug: 'ccna-srwe',
     titre: 'CCNA v2.0 — SRWE (2/3)',
     titreLong: 'CCNA Commutation, Routage et Wi-Fi (Module 2/3)',
+    delivrePar: 'Cisco, à l\'issue de l\'examen surveillé Pearson VUE',
     editeur: 'Cisco Networking Academy', famille: 'CCNA et CCNP',
     niveau: 'Intermédiaire', duree: '70 heures', dureeJours: 9,
     certification: 'Cisco CCNA v2.0 200-301',
@@ -396,6 +409,7 @@ export const FORMATIONS: Formation[] = [
     slug: 'ccna-ensa',
     titre: 'CCNA v2.0 — ENSA (3/3)',
     titreLong: 'CCNA Réseaux d\'entreprise, Sécurité et Automatisation (Module 3/3)',
+    delivrePar: 'Cisco, à l\'issue de l\'examen surveillé Pearson VUE',
     editeur: 'Cisco Networking Academy', famille: 'CCNA et CCNP',
     niveau: 'Avancé', duree: '70 heures', dureeJours: 9,
     certification: 'Cisco CCNA v2.0 200-301',
@@ -411,6 +425,7 @@ export const FORMATIONS: Formation[] = [
     slug: 'ccna-cisco',
     titre: 'CCNA v2.0 — Parcours complet',
     titreLong: 'CCNA v2.0 — Parcours complet ITN · SRWE · ENSA, préparation à la certification Cisco 200-301',
+    delivrePar: 'Cisco, à l\'issue de l\'examen surveillé Pearson VUE',
     editeur: 'Cisco Networking Academy', famille: 'CCNA et CCNP',
     niveau: 'Intermédiaire', duree: '210 h (e-learning) · 35 h (présentiel)', dureeJours: 27,
     certification: 'Cisco CCNA 200-301 (blueprint v2.0)',
@@ -434,6 +449,7 @@ export const FORMATIONS: Formation[] = [
     slug: 'ccnp-encor',
     titre: 'CCNP Enterprise — ENCOR',
     titreLong: 'CCNP Enterprise : Core Networking (ENCOR 350-401) v9',
+    delivrePar: 'Cisco, à l\'issue de l\'examen surveillé Pearson VUE',
     editeur: 'Cisco Networking Academy', famille: 'CCNA et CCNP',
     niveau: 'Avancé', duree: '70 heures', dureeJours: 10,
     certification: 'Cisco Certified Specialist – Enterprise Core',
@@ -449,6 +465,7 @@ export const FORMATIONS: Formation[] = [
     slug: 'ccnp-enarsi',
     titre: 'CCNP Enterprise — ENARSI',
     titreLong: 'CCNP Enterprise : Advanced Routing (ENARSI 300-410) v9',
+    delivrePar: 'Cisco, à l\'issue de l\'examen surveillé Pearson VUE',
     editeur: 'Cisco Networking Academy', famille: 'CCNA et CCNP',
     niveau: 'Avancé', duree: '70 heures', dureeJours: 10,
     certification: 'Cisco Certified Specialist – Enterprise Advanced Infrastructure',
@@ -480,6 +497,7 @@ export const FORMATIONS: Formation[] = [
     slug: 'cyberops',
     titre: 'CCNA Cybersecurity',
     titreLong: 'CCNA Cybersecurity — Opérations de cybersécurité SOC (ex-CyberOps Associate)',
+    delivrePar: 'Cisco, à l\'issue de l\'examen surveillé Pearson VUE',
     editeur: 'Cisco Networking Academy', famille: 'Cybersécurité',
     niveau: 'Intermédiaire', duree: '60 heures', dureeJours: 8,
     certification: 'Cisco Certified CCNA Cybersecurity 200-201',
@@ -511,6 +529,7 @@ export const FORMATIONS: Formation[] = [
     slug: 'python-essentials-1',
     titre: 'Python Essentials 1',
     titreLong: 'Python Essentials 1 — Introduction à Python (PCEP)',
+    delivrePar: 'l\'OpenEDG Python Institute',
     editeur: 'Cisco Networking Academy', famille: 'Programmation',
     niveau: 'Fondamental', duree: '40 heures', dureeJours: 5,
     certification: 'PCEP — Python Entry-Level (OpenEDG)',
@@ -525,6 +544,7 @@ export const FORMATIONS: Formation[] = [
     slug: 'python-essentials-2',
     titre: 'Python Essentials 2',
     titreLong: 'Python Essentials 2 — Python avancé et POO (PCAP)',
+    delivrePar: 'l\'OpenEDG Python Institute',
     editeur: 'Cisco Networking Academy', famille: 'Programmation',
     niveau: 'Intermédiaire', duree: '40 heures', dureeJours: 5,
     certification: 'PCAP — Python Associate (OpenEDG)',
@@ -539,6 +559,7 @@ export const FORMATIONS: Formation[] = [
     slug: 'devnet-associate',
     titre: 'CCNA Automation',
     titreLong: 'CCNA Automation — Automatisation réseau Cisco (ex-DevNet)',
+    delivrePar: 'Cisco, à l\'issue de l\'examen surveillé Pearson VUE',
     editeur: 'Cisco Networking Academy', famille: 'Programmation',
     niveau: 'Intermédiaire', duree: '50 heures', dureeJours: 6,
     certification: 'Cisco Certified CCNA Automation 200-901',
@@ -643,6 +664,7 @@ export const FORMATIONS: Formation[] = [
     slug: 'linux-essentials',
     titre: 'Linux Essentials',
     titreLong: 'NDG Linux Essentials — Introduction à Linux (LPI 010)',
+    delivrePar: 'le Linux Professional Institute (LPI)',
     editeur: 'Cisco Networking Academy', famille: 'Socle & Reconversion',
     niveau: 'Fondamental', duree: '40 heures', dureeJours: 5,
     certification: 'LPI Linux Essentials 010-160',

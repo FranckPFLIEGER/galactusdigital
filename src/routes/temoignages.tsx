@@ -305,7 +305,7 @@ function TemoignagesPage() {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill,minmax(200px,1fr))', gap: '2rem', textAlign: 'center' }}>
               {[
                 { num: SATISFACTION_GLOBALE, label: 'Note satisfaction', sub: 'Moyenne 2023-2025' },
-                { num: '100 %', label: 'Taux de réussite', sub: "Parmi les candidats présentés à l'examen" },
+                { num: '100 %', label: 'Taux de réussite', sub: "À l'examen final des cours Cisco Networking Academy" },
                 { num: String(RESULTATS_TOTAL_FORMES), label: 'Apprenants formés', sub: '2023-2025' },
                 { num: '7', label: 'Territoires', sub: 'Caraïbes · Océan Indien · France' },
               ].map(s => (

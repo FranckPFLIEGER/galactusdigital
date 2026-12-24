@@ -1,11 +1,14 @@
-import { ArrowRight, Award, Cloud, Globe, Network, Terminal } from 'lucide-react'
+import { ArrowRight, Award, Globe, Network, ShieldCheck, Terminal } from 'lucide-react'
 
 const floatingBadges = [
   {
     cls: 'badge-a',
+    // 24/12/2026 — Ce badge affichait encore « AZ-900 · AZ-104 · PL-300 · MS-4010 »,
+    // codes Microsoft retirés de l'offre le 12/11/2026. Remplacé par l'offre cyber
+    // réellement au catalogue.
     label: 'Cybersécurité',
-    sub: 'AZ-900 · AZ-104 · PL-300 · MS-4010',
-    Icon: Cloud,
+    sub: 'Cybersecurity Essentials · Ethical Hacker · CCNA Cybersecurity',
+    Icon: ShieldCheck,
   },
   {
     cls: 'badge-b',
@@ -16,7 +19,7 @@ const floatingBadges = [
   {
     cls: 'badge-c',
     label: 'Cisco',
-    sub: 'CCNA · CCNA Cybersecurity · IoT · CCNA Automation',
+    sub: 'CCNA · CCNP Enterprise · CCNA Automation · IoT',
     Icon: Network,
   },
   {

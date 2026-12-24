@@ -56,7 +56,7 @@ const DATA = {
     "Supports de cours officiels inclus (version numérique Cisco Networking Academy)",
     "Certification PCEP — Certified Entry-Level Python Programmer (Python Institute) envoyée par mail à l'issue du parcours",
     "Attestation de formation, de présence et plan de travail individuel (Circ. DGEFP/MOC/2026/30 Art. 3)",
-    "Préparation complète à l'examen de certification de l'éditeur, qui reste optionnel et à la charge du candidat",
+    "Préparation complète à l'examen de certification de l'éditeur, passé séparément et en option",
   ],
 }
 

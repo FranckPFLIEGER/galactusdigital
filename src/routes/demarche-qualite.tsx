@@ -68,7 +68,7 @@ function DemarcheQualitePage() {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(200px,1fr))', gap: '1.5rem', marginBottom: '3rem' }}>
               {[
                 { num: String(RESULTATS_TOTAL_FORMES), label: 'Candidats formés 2023-2025', sub: 'Entrées effectives en formation, toutes certifications IT' },
-                { num: '100 %',  label: 'Taux de réussite',    sub: "Parmi les seuls candidats présentés à l'examen" },
+                { num: '100 %',  label: 'Taux de réussite',    sub: "À l'examen final des cours Cisco Networking Academy, candidats présentés" },
                 { num: '0 %',    label: "Taux d'abandon",      sub: 'Interruptions définitives après entrée en formation, 2023-2025' },
                 { num: SATISFACTION_GLOBALE, label: 'Note de satisfaction', sub: "Moyenne de l'appréciation générale, 2023-2025" },
               ].map(s => (
@@ -87,7 +87,7 @@ function DemarcheQualitePage() {
               <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.88rem', minWidth: '700px' }}>
                 <thead>
                   <tr style={{ background: 'var(--g-black)', color: '#fff' }}>
-                    {['Année', 'Candidats formés', 'Abandons', 'Annulations', 'Réussite parmi présentés à l\'examen', 'Questionnaires recueillis', 'Note moyenne'].map(h => (
+                    {['Année', 'Candidats formés', 'Abandons', 'Annulations', 'Réussite à l\'examen final NetAcad (présentés)', 'Questionnaires recueillis', 'Note moyenne'].map(h => (
                       <th key={h} style={{ fontFamily: 'var(--font-title)', fontSize: '0.68rem', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', padding: '0.75rem 1rem', textAlign: 'center', borderRight: '1px solid rgba(255,255,255,0.08)' }}>{h}</th>
                     ))}
                   </tr>
@@ -108,7 +108,7 @@ function DemarcheQualitePage() {
               </table>
             </div>
             <p style={{ fontSize: '0.75rem', color: '#888', marginTop: '0.75rem', fontStyle: 'italic', lineHeight: 1.6 }}>
-              * Taux de réussite calculé sur les seuls candidats ayant effectivement passé l'examen : il ne doit pas être lu comme un taux d'obtention rapporté aux entrants.
+              * Taux de réussite calculé sur les seuls candidats ayant effectivement passé l'examen final du cours Cisco Networking Academy, hors examens de certification des éditeurs : il ne doit pas être lu comme un taux d'obtention rapporté aux entrants.
               Abandons et annulations comptabilisés sur les parcours engagés (après entrée effective en formation), hors désistements antérieurs au démarrage. Données consignées au registre de suivi et justifiables sur pièces en audit. La note moyenne d'une année est calculée sur les seuls questionnaires effectivement remis, dont le nombre est publié dans la colonne précédente : 39 questionnaires signés sur l'ensemble de la période, tous dépouillés, chacun consultable en audit. Un tiret signale une donnée qui n'est pas justifiable sur pièces à la date d'arrêté : aucun chiffre n'est alors publié pour cette case, plutôt qu'une valeur approchée.
               {' '}{RESULTATS_ANNEE_EN_COURS}
             </p>

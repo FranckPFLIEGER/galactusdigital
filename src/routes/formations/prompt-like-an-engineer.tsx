@@ -46,7 +46,7 @@ const DATA = {
   // Objectifs pédagogiques
   objectifs: [
     'Appliquer un flux de travail structuré et reproductible : concevoir, itérer, vérifier, réutiliser',
-    'Décomposer une tâche complexe en sous-tâches confiables à un modèle',
+    'Décomposer une tâche complexe en sous-tâches que l\'on peut confier à un modèle',
     'Construire un flux de travail respectueux de la confidentialité : modèle local pour les données sensibles, agent public pour le reste',
     'Maîtriser les motifs d\'ingénierie de prompt : exemples guidés, raisonnement explicite, enchaînement, panels d\'experts',
     'Évaluer une sortie de modèle sur sa justesse et sa conformité à l\'intention',
@@ -277,7 +277,7 @@ function PromptLikeAnEngineerPage() {
         </section>
 
         {/* ── Modalités & tarifs ── */}
-        <TarifsModalites slug="introduction-ia-moderne" />
+        <TarifsModalites slug="prompt-like-an-engineer" />
 
         {/* ── Description ── */}
         <section style={{ background: 'var(--g-offwhite)', padding: '4rem 2rem' }}>
@@ -491,7 +491,7 @@ function PromptLikeAnEngineerPage() {
           }
         `}</style>
         {/* ── Information du public — RNQ V2 indicateurs 1, 2 et 3 ── */}
-        <InfoCertifiante slug="introduction-ia-moderne" />
+        <InfoCertifiante slug="prompt-like-an-engineer" />
 
       </main>
       <Footer />

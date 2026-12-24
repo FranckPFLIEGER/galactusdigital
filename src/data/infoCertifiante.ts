@@ -259,7 +259,7 @@ export function getInfoCertifiante(slug: string): InfoCertifiante | null {
   // ── Enregistrement RNCP / RS
   const enregistrement =
     o.enregistrement ??
-    `${f.certification} — certification délivrée par ${f.editeur}. ` +
+    `${f.certification} — certification délivrée par ${f.delivrePar ?? f.editeur}. ` +
       'GALACTUS Digital ne détient aucune habilitation de certificateur lui permettant de la ' +
       'délivrer au titre d\'un enregistrement au RNCP ou au Répertoire spécifique de ' +
       'France Compétences. Cette formation n\'est donc pas éligible au CPF, aucune offre ' +

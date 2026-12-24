@@ -56,7 +56,7 @@ const DATA = {
     "Supports de cours officiels Cisco inclus (version numérique Cisco Networking Academy)",
     "Certification Cisco Networking Essentials envoyée par mail à l'issue du parcours",
     "Attestation de formation, de présence et plan de travail individuel (Circ. DGEFP/MOC/2026/30 Art. 3)",
-    "Examen final du cours Cisco Networking Academy intégré au programme — l'examen de certification surveillé reste optionnel et à la charge du candidat",
+    "Examen final du cours Cisco Networking Academy intégré au programme — certificat et badge compris",
   ],
 }
 

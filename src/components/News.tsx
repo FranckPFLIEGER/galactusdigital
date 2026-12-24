@@ -19,6 +19,23 @@ const articles = [
     link: '/demarche-qualite',
     linkLabel: 'Voir notre démarche qualité',
   },
+  // Intervention du 8 décembre 2026 à Tech @n Nou. Pièce de veille au titre du
+  // critère 6 du RNQ V2 : indicateur 24 (veille sur les compétences, les métiers
+  // et les emplois) et indicateur 25 (veille sur les innovations pédagogiques et
+  // technologiques). Les deux indicateurs exigent que les enseignements de la
+  // veille soient EXPLOITÉS : le support est la sortie de veille, la trace de
+  // l'exploitation est portée au registre 0-04 du kit qualité. Cet article est
+  // placé en deuxième position tant que l'article « Guide de lecture V10 » doit
+  // rester en tête, c'est-à-dire jusqu'au 31 décembre 2026 ; il prend la tête
+  // au 1er janvier 2027.
+  {
+    date: 'Décembre 2026',
+    title: "Tech @n Nou 2026 : nous sommes intervenus sur la formation IT à l'ère de l'IA",
+    desc: "L'Agence du numérique dans le secteur public de Guadeloupe (ADNSP) a tenu la troisième édition de Tech @n Nou le mardi 8 décembre 2026 au Casino du Gosier, sur le thème « Résilience & Souveraineté ». GALACTUS Digital y est intervenu à 14 h sur la formation IT à l'ère de l'IA, aux côtés de l'ANCT, du Centre de gestion de la fonction publique territoriale de Guadeloupe, de l'ACCYB, de Bitdefender, d'Arpège, de Canal+ Business Telecom, de Karu Data, de SGH Antilles, d'Infinity Technology et de WIMI. Notre intervention expose ce que l'IA change à la formation IT, sur la base de sources publiques datées et citées une à une : 39 % des compétences clés des salariés vont changer d'ici 2030 selon le Forum économique mondial ; en France, 54 % des salariés utilisent déjà l'IA générative au travail mais 25 % seulement s'y sont formés, selon le baromètre Cegos 2026 ; encadrée, l'IA double les progrès des apprenants, alors que sans garde-fous les notes d'examen sont 17 % plus basses qu'en son absence, d'après les essais contrôlés publiés dans Scientific Reports et dans PNAS en 2025 ; 92 % des employeurs interrogés par Pearson en 2026 exigent ou privilégient la certification. Le volet ultramarin est traité à part : 20 % des habitants des DOM sont en difficulté avec le numérique contre 15 % dans l'Hexagone, et près d'un recrutement sur deux est jugé difficile en Guadeloupe comme en Martinique. Ce que nous en retenons pour notre offre : le réseau et la sécurité représentent 90 % de l'examen CCNA 2.0 applicable au 3 février 2027, l'IA s'ajoute au programme sans s'y substituer, et la compétence continue de se prouver par une certification. Le support complet, sources et méthode comprises, est publié ci-dessous. Il a été mis à jour le 24 décembre 2026 sur un seul point : la durée du cours AI Technical Practitioner, alignée sur notre catalogue (40 heures).",
+    tag: 'Intervention',
+    image: '/actu/tech-an-nou-2026.png',
+    pdf: '/docs/tech-an-nou-2026-formation-it-ia.pdf',
+  },
   {
     date: 'Octobre 2026',
     title: "Certification professionnelle : un dossier en instruction au Répertoire spécifique",
